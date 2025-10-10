@@ -1,0 +1,1001 @@
+bird_id,species,age_group,weight,injury_type,habitat_region,arrival_day,received_treatment,hours_in_care,recovered
+B001,Sparrow,Adult,45,Minor Cut,Urban,Monday,Yes,72,Yes
+B002,Parrot,Juvenile,95,Wing Fracture,Forest,Tuesday,Yes,168,Yes
+B003,Crow,Adult,120,Dehydration,Urban,Wednesday,No,24,No
+B004,Falcon,Adult,980,Leg Injury,Desert,Thursday,Yes,210,Yes
+B005,Pigeon,Juvenile,320,Minor Cut,Urban,Friday,Yes,60,Yes
+B006,Sparrow,Chick,30,Poisoning,Urban,Saturday,No,36,No
+B007,Parrot,Adult,105,Head Trauma,Forest,Sunday,Yes,192,No
+B008,Crow,Juvenile,150,Dehydration,Coastal,Monday,Yes,84,Yes
+B009,Falcon,Adult,1100,Leg Injury,Desert,Tuesday,Yes,240,Yes
+B010,Pigeon,Chick,280,Wing Fracture,Urban,Wednesday,No,48,No
+B011,Sparrow,Juvenile,55,Minor Cut,Forest,Thursday,Yes,96,Yes
+B012,Parrot,Adult,90,Poisoning,Urban,Friday,Yes,120,Yes
+B013,Crow,Adult,135,Head Trauma,Urban,Saturday,No,30,No
+B014,Falcon,Adult,950,Wing Fracture,Desert,Sunday,Yes,216,Yes
+B015,Pigeon,Juvenile,310,Leg Injury,Coastal,Monday,Yes,144,Yes
+B016,Sparrow,Chick,35,Dehydration,Forest,Tuesday,No,18,No
+B017,Parrot,Juvenile,80,Poisoning,Urban,Wednesday,Yes,156,No
+B018,Crow,Adult,140,Minor Cut,Urban,Thursday,Yes,48,Yes
+B019,Falcon,Adult,890,Head Trauma,Desert,Friday,No,60,No
+B020,Pigeon,Adult,300,Wing Fracture,Coastal,Saturday,Yes,180,Yes
+B021,Sparrow,Juvenile,50,Minor Cut,Urban,Sunday,Yes,72,Yes
+B022,Parrot,Chick,70,Leg Injury,Forest,Monday,No,42,No
+B023,Crow,Adult,115,Poisoning,Urban,Tuesday,Yes,192,Yes
+B024,Falcon,Adult,960,Head Trauma,Desert,Wednesday,Yes,220,Yes
+B025,Pigeon,Juvenile,295,Dehydration,Coastal,Thursday,Yes,90,Yes
+B026,Sparrow,Chick,33,Minor Cut,Forest,Friday,Yes,60,Yes
+B027,Parrot,Adult,88,Poisoning,Urban,Saturday,No,24,No
+B028,Crow,Juvenile,125,Wing Fracture,Urban,Sunday,Yes,144,Yes
+B029,Falcon,Adult,1010,Leg Injury,Desert,Monday,Yes,200,Yes
+B030,Pigeon,Adult,315,Head Trauma,Coastal,Tuesday,No,36,No
+B031,Sparrow,Juvenile,48,Dehydration,Urban,Wednesday,Yes,84,Yes
+B032,Parrot,Chick,65,Minor Cut,Forest,Thursday,Yes,72,Yes
+B033,Crow,Adult,140,Poisoning,Urban,Friday,Yes,168,Yes
+B034,Falcon,Adult,950,Wing Fracture,Desert,Saturday,Yes,192,Yes
+B035,Pigeon,Juvenile,290,Leg Injury,Coastal,Sunday,No,48,No
+B036,Sparrow,Adult,46,Head Trauma,Urban,Monday,No,30,No
+B037,Parrot,Juvenile,85,Dehydration,Forest,Tuesday,Yes,120,Yes
+B038,Crow,Adult,125,Minor Cut,Urban,Wednesday,Yes,108,Yes
+B039,Falcon,Adult,970,Poisoning,Desert,Thursday,No,42,No
+B040,Pigeon,Juvenile,305,Leg Injury,Coastal,Friday,Yes,156,Yes
+B041,Sparrow,Chick,28,Wing Fracture,Urban,Saturday,No,36,No
+B042,Parrot,Adult,92,Head Trauma,Forest,Sunday,Yes,192,Yes
+B043,Crow,Juvenile,130,Poisoning,Urban,Monday,Yes,168,Yes
+B044,Falcon,Adult,1025,Minor Cut,Desert,Tuesday,Yes,204,Yes
+B045,Pigeon,Adult,320,Dehydration,Coastal,Wednesday,Yes,96,Yes
+B046,Sparrow,Juvenile,52,Head Trauma,Urban,Thursday,No,24,No
+B047,Parrot,Chick,60,Wing Fracture,Forest,Friday,Yes,72,Yes
+B048,Crow,Adult,140,Leg Injury,Urban,Saturday,Yes,144,Yes
+B049,Falcon,Adult,980,Poisoning,Desert,Sunday,No,60,No
+B050,Pigeon,Juvenile,300,Minor Cut,Coastal,Monday,Yes,120,Yes
+B051,Sparrow,Adult,47,Dehydration,Urban,Tuesday,Yes,84,Yes
+B052,Parrot,Juvenile,95,Head Trauma,Forest,Wednesday,Yes,168,Yes
+B053,Crow,Adult,120,Leg Injury,Urban,Thursday,Yes,132,Yes
+B054,Falcon,Adult,970,Wing Fracture,Desert,Friday,Yes,216,Yes
+B055,Pigeon,Adult,315,Poisoning,Coastal,Saturday,No,36,No
+B056,Sparrow,Juvenile,53,Minor Cut,Urban,Sunday,Yes,96,Yes
+B057,Parrot,Chick,68,Dehydration,Forest,Monday,Yes,60,Yes
+B058,Crow,Adult,145,Head Trauma,Urban,Tuesday,No,30,No
+B059,Falcon,Adult,940,Poisoning,Desert,Wednesday,Yes,204,Yes
+B060,Pigeon,Juvenile,280,Wing Fracture,Coastal,Thursday,Yes,168,Yes
+B061,Sparrow,Adult,49,Leg Injury,Urban,Friday,Yes,120,Yes
+B062,Parrot,Juvenile,90,Dehydration,Forest,Saturday,No,42,No
+B063,Crow,Adult,130,Minor Cut,Urban,Sunday,Yes,108,Yes
+B064,Falcon,Adult,950,Head Trauma,Desert,Monday,Yes,216,Yes
+B065,Pigeon,Adult,300,Poisoning,Coastal,Tuesday,Yes,132,Yes
+B066,Sparrow,Chick,34,Wing Fracture,Urban,Wednesday,No,48,No
+B067,Parrot,Adult,88,Leg Injury,Forest,Thursday,Yes,180,Yes
+B068,Crow,Juvenile,140,Dehydration,Urban,Friday,Yes,156,Yes
+B069,Falcon,Adult,960,Minor Cut,Desert,Saturday,Yes,192,Yes
+B070,Pigeon,Juvenile,305,Poisoning,Coastal,Sunday,No,36,No
+B071,Sparrow,Juvenile,50,Head Trauma,Urban,Monday,Yes,108,Yes
+B072,Parrot,Chick,72,Minor Cut,Forest,Tuesday,Yes,96,Yes
+B073,Crow,Adult,125,Leg Injury,Urban,Wednesday,Yes,120,Yes
+B074,Falcon,Adult,940,Dehydration,Desert,Thursday,No,30,No
+B075,Pigeon,Adult,320,Wing Fracture,Coastal,Friday,Yes,204,Yes
+B076,Sparrow,Adult,48,Poisoning,Urban,Saturday,Yes,84,Yes
+B077,Parrot,Juvenile,92,Head Trauma,Forest,Sunday,Yes,156,Yes
+B078,Crow,Adult,135,Minor Cut,Urban,Monday,No,36,No
+B079,Falcon,Adult,980,Poisoning,Desert,Tuesday,Yes,240,Yes
+B080,Pigeon,Juvenile,290,Leg Injury,Coastal,Wednesday,Yes,180,Yes
+B081,Sparrow,Chick,33,Dehydration,Urban,Thursday,No,24,No
+B082,Parrot,Adult,85,Wing Fracture,Forest,Friday,Yes,144,Yes
+B083,Crow,Adult,120,Head Trauma,Urban,Saturday,Yes,168,Yes
+B084,Falcon,Adult,1000,Minor Cut,Desert,Sunday,Yes,216,Yes
+B085,Pigeon,Juvenile,310,Poisoning,Coastal,Monday,No,48,No
+B086,Sparrow,Juvenile,52,Leg Injury,Urban,Tuesday,Yes,108,Yes
+B087,Parrot,Chick,70,Dehydration,Forest,Wednesday,Yes,84,Yes
+B088,Crow,Adult,130,Minor Cut,Urban,Thursday,Yes,132,Yes
+B089,Falcon,Adult,980,Head Trauma,Desert,Friday,Yes,204,Yes
+B090,Pigeon,Adult,295,Wing Fracture,Coastal,Saturday,Yes,180,Yes
+B091,Sparrow,Adult,46,Poisoning,Urban,Sunday,No,30,No
+B092,Parrot,Juvenile,98,Leg Injury,Forest,Monday,Yes,168,Yes
+B093,Crow,Adult,120,Dehydration,Urban,Tuesday,Yes,108,Yes
+B094,Falcon,Adult,965,Poisoning,Desert,Wednesday,Yes,220,Yes
+B095,Pigeon,Juvenile,285,Minor Cut,Coastal,Thursday,Yes,132,Yes
+B096,Sparrow,Chick,37,Head Trauma,Urban,Friday,No,42,No
+B097,Parrot,Adult,89,Poisoning,Forest,Saturday,Yes,144,Yes
+B098,Crow,Juvenile,125,Leg Injury,Urban,Sunday,Yes,156,Yes
+B099,Falcon,Adult,995,Dehydration,Desert,Monday,Yes,192,Yes
+B100,Pigeon,Adult,310,Wing Fracture,Coastal,Tuesday,Yes,180,Yes
+B101,Sparrow,Juvenile,51,Dehydration,Urban,Wednesday,Yes,96,Yes
+B102,Parrot,Adult,93,Minor Cut,Forest,Thursday,Yes,144,Yes
+B103,Crow,Adult,125,Head Trauma,Coastal,Friday,No,60,No
+B104,Falcon,Adult,975,Wing Fracture,Desert,Saturday,Yes,210,Yes
+B105,Pigeon,Juvenile,300,Poisoning,Urban,Sunday,Yes,120,Yes
+B106,Sparrow,Chick,29,Leg Injury,Forest,Monday,No,36,No
+B107,Parrot,Juvenile,82,Dehydration,Urban,Tuesday,Yes,84,Yes
+B108,Crow,Adult,145,Poisoning,Urban,Wednesday,Yes,132,Yes
+B109,Falcon,Adult,950,Minor Cut,Desert,Thursday,Yes,216,Yes
+B110,Pigeon,Adult,315,Head Trauma,Coastal,Friday,No,48,No
+B111,Sparrow,Adult,44,Dehydration,Urban,Saturday,Yes,72,Yes
+B112,Parrot,Chick,75,Wing Fracture,Forest,Sunday,Yes,156,Yes
+B113,Crow,Adult,130,Leg Injury,Urban,Monday,No,42,No
+B114,Falcon,Adult,965,Poisoning,Desert,Tuesday,Yes,240,Yes
+B115,Pigeon,Juvenile,310,Minor Cut,Coastal,Wednesday,Yes,144,Yes
+B116,Sparrow,Juvenile,55,Head Trauma,Urban,Thursday,Yes,108,Yes
+B117,Parrot,Adult,91,Dehydration,Forest,Friday,No,30,No
+B118,Crow,Juvenile,135,Minor Cut,Urban,Saturday,Yes,120,Yes
+B119,Falcon,Adult,970,Leg Injury,Desert,Sunday,Yes,204,Yes
+B120,Pigeon,Adult,320,Poisoning,Coastal,Monday,Yes,132,Yes
+B121,Sparrow,Chick,36,Wing Fracture,Forest,Tuesday,No,42,No
+B122,Parrot,Juvenile,85,Minor Cut,Urban,Wednesday,Yes,120,Yes
+B123,Crow,Adult,128,Head Trauma,Urban,Thursday,Yes,132,Yes
+B124,Falcon,Adult,950,Dehydration,Desert,Friday,Yes,168,Yes
+B125,Pigeon,Juvenile,300,Leg Injury,Coastal,Saturday,Yes,144,Yes
+B126,Sparrow,Adult,48,Poisoning,Urban,Sunday,Yes,96,Yes
+B127,Parrot,Chick,70,Head Trauma,Forest,Monday,No,30,No
+B128,Crow,Adult,122,Wing Fracture,Urban,Tuesday,Yes,180,Yes
+B129,Falcon,Adult,990,Minor Cut,Desert,Wednesday,Yes,192,Yes
+B130,Pigeon,Adult,315,Poisoning,Coastal,Thursday,No,48,No
+B131,Sparrow,Juvenile,53,Dehydration,Urban,Friday,Yes,108,Yes
+B132,Parrot,Adult,87,Leg Injury,Forest,Saturday,Yes,144,Yes
+B133,Crow,Juvenile,145,Minor Cut,Urban,Sunday,Yes,156,Yes
+B134,Falcon,Adult,940,Head Trauma,Desert,Monday,No,42,No
+B135,Pigeon,Juvenile,295,Dehydration,Coastal,Tuesday,Yes,120,Yes
+B136,Sparrow,Chick,31,Wing Fracture,Urban,Wednesday,No,36,No
+B137,Parrot,Juvenile,90,Poisoning,Forest,Thursday,Yes,108,Yes
+B138,Crow,Adult,125,Leg Injury,Urban,Friday,Yes,132,Yes
+B139,Falcon,Adult,975,Dehydration,Desert,Saturday,Yes,216,Yes
+B140,Pigeon,Adult,305,Minor Cut,Coastal,Sunday,Yes,156,Yes
+B141,Sparrow,Adult,47,Head Trauma,Urban,Monday,No,30,No
+B142,Parrot,Juvenile,95,Wing Fracture,Forest,Tuesday,Yes,132,Yes
+B143,Crow,Adult,130,Poisoning,Urban,Wednesday,Yes,144,Yes
+B144,Falcon,Adult,965,Leg Injury,Desert,Thursday,Yes,204,Yes
+B145,Pigeon,Juvenile,310,Dehydration,Coastal,Friday,Yes,120,Yes
+B146,Sparrow,Chick,33,Minor Cut,Forest,Saturday,Yes,84,Yes
+B147,Parrot,Adult,89,Head Trauma,Urban,Sunday,No,42,No
+B148,Crow,Juvenile,125,Poisoning,Urban,Monday,Yes,168,Yes
+B149,Falcon,Adult,995,Wing Fracture,Desert,Tuesday,Yes,216,Yes
+B150,Pigeon,Adult,320,Minor Cut,Coastal,Wednesday,Yes,144,Yes
+B151,Sparrow,Juvenile,50,Dehydration,Urban,Thursday,Yes,96,Yes
+B152,Parrot,Chick,73,Poisoning,Forest,Friday,No,24,No
+B153,Crow,Adult,135,Leg Injury,Urban,Saturday,Yes,156,Yes
+B154,Falcon,Adult,950,Head Trauma,Desert,Sunday,Yes,192,Yes
+B155,Pigeon,Juvenile,305,Dehydration,Coastal,Monday,Yes,132,Yes
+B156,Sparrow,Adult,48,Minor Cut,Urban,Tuesday,Yes,84,Yes
+B157,Parrot,Juvenile,90,Wing Fracture,Forest,Wednesday,Yes,120,Yes
+B158,Crow,Adult,130,Poisoning,Urban,Thursday,No,36,No
+B159,Falcon,Adult,985,Leg Injury,Desert,Friday,Yes,220,Yes
+B160,Pigeon,Adult,315,Head Trauma,Coastal,Saturday,Yes,132,Yes
+B161,Sparrow,Chick,37,Dehydration,Urban,Sunday,No,30,No
+B162,Parrot,Adult,85,Minor Cut,Forest,Monday,Yes,108,Yes
+B163,Crow,Juvenile,140,Head Trauma,Urban,Tuesday,Yes,156,Yes
+B164,Falcon,Adult,970,Poisoning,Desert,Wednesday,Yes,204,Yes
+B165,Pigeon,Juvenile,300,Wing Fracture,Coastal,Thursday,Yes,168,Yes
+B166,Sparrow,Juvenile,52,Leg Injury,Urban,Friday,Yes,120,Yes
+B167,Parrot,Chick,68,Poisoning,Forest,Saturday,No,42,No
+B168,Crow,Adult,125,Minor Cut,Urban,Sunday,Yes,108,Yes
+B169,Falcon,Adult,965,Dehydration,Desert,Monday,Yes,192,Yes
+B170,Pigeon,Adult,320,Leg Injury,Coastal,Tuesday,Yes,156,Yes
+B171,Sparrow,Adult,45,Head Trauma,Urban,Wednesday,No,30,No
+B172,Parrot,Juvenile,95,Wing Fracture,Forest,Thursday,Yes,132,Yes
+B173,Crow,Adult,130,Dehydration,Urban,Friday,Yes,108,Yes
+B174,Falcon,Adult,960,Minor Cut,Desert,Saturday,Yes,180,Yes
+B175,Pigeon,Juvenile,310,Poisoning,Coastal,Sunday,Yes,144,Yes
+B176,Sparrow,Chick,35,Leg Injury,Urban,Monday,No,36,No
+B177,Parrot,Adult,88,Head Trauma,Forest,Tuesday,Yes,168,Yes
+B178,Crow,Juvenile,120,Poisoning,Urban,Wednesday,Yes,132,Yes
+B179,Falcon,Adult,980,Dehydration,Desert,Thursday,Yes,216,Yes
+B180,Pigeon,Adult,315,Wing Fracture,Coastal,Friday,Yes,180,Yes
+B181,Sparrow,Juvenile,53,Minor Cut,Urban,Saturday,Yes,96,Yes
+B182,Parrot,Chick,70,Dehydration,Forest,Sunday,No,42,No
+B183,Crow,Adult,140,Leg Injury,Urban,Monday,Yes,132,Yes
+B184,Falcon,Adult,990,Poisoning,Desert,Tuesday,Yes,204,Yes
+B185,Pigeon,Juvenile,295,Head Trauma,Coastal,Wednesday,Yes,132,Yes
+B186,Sparrow,Adult,46,Dehydration,Urban,Thursday,Yes,84,Yes
+B187,Parrot,Juvenile,92,Wing Fracture,Forest,Friday,Yes,144,Yes
+B188,Crow,Adult,125,Poisoning,Urban,Saturday,Yes,156,Yes
+B189,Falcon,Adult,975,Leg Injury,Desert,Sunday,Yes,216,Yes
+B190,Pigeon,Adult,320,Minor Cut,Coastal,Monday,Yes,132,Yes
+B191,Sparrow,Chick,31,Head Trauma,Urban,Tuesday,No,24,No
+B192,Parrot,Adult,87,Dehydration,Forest,Wednesday,Yes,108,Yes
+B193,Crow,Juvenile,135,Leg Injury,Urban,Thursday,Yes,144,Yes
+B194,Falcon,Adult,985,Poisoning,Desert,Friday,Yes,204,Yes
+B195,Pigeon,Juvenile,310,Wing Fracture,Coastal,Saturday,Yes,180,Yes
+B196,Sparrow,Adult,49,Minor Cut,Urban,Sunday,Yes,96,Yes
+B197,Parrot,Juvenile,98,Head Trauma,Forest,Monday,Yes,156,Yes
+B198,Crow,Adult,120,Dehydration,Urban,Tuesday,Yes,132,Yes
+B199,Falcon,Adult,970,Leg Injury,Desert,Wednesday,Yes,192,Yes
+B200,Pigeon,Adult,305,Poisoning,Coastal,Thursday,Yes,156,Yes
+B201,Sparrow,Juvenile,54,Minor Cut,Urban,Friday,Yes,96,Yes
+B202,Parrot,Adult,94,Poisoning,Forest,Saturday,Yes,144,Yes
+B203,Crow,Adult,125,Dehydration,Urban,Sunday,Yes,132,Yes
+B204,Falcon,Adult,955,Head Trauma,Desert,Monday,Yes,210,Yes
+B205,Pigeon,Juvenile,305,Wing Fracture,Coastal,Tuesday,Yes,180,Yes
+B206,Sparrow,Chick,32,Leg Injury,Forest,Wednesday,No,36,No
+B207,Parrot,Juvenile,89,Head Trauma,Urban,Thursday,Yes,108,Yes
+B208,Crow,Adult,130,Minor Cut,Urban,Friday,Yes,144,Yes
+B209,Falcon,Adult,980,Poisoning,Desert,Saturday,Yes,192,Yes
+B210,Pigeon,Adult,310,Leg Injury,Coastal,Sunday,Yes,168,Yes
+B211,Sparrow,Adult,47,Dehydration,Urban,Monday,Yes,84,Yes
+B212,Parrot,Chick,71,Wing Fracture,Forest,Tuesday,Yes,60,Yes
+B213,Crow,Juvenile,125,Head Trauma,Urban,Wednesday,No,48,No
+B214,Falcon,Adult,970,Minor Cut,Desert,Thursday,Yes,220,Yes
+B215,Pigeon,Juvenile,300,Poisoning,Coastal,Friday,Yes,120,Yes
+B216,Sparrow,Juvenile,52,Leg Injury,Urban,Saturday,Yes,96,Yes
+B217,Parrot,Adult,91,Dehydration,Forest,Sunday,Yes,132,Yes
+B218,Crow,Adult,140,Poisoning,Urban,Monday,No,42,No
+B219,Falcon,Adult,950,Head Trauma,Desert,Tuesday,Yes,204,Yes
+B220,Pigeon,Adult,320,Minor Cut,Coastal,Wednesday,Yes,132,Yes
+B221,Sparrow,Chick,35,Dehydration,Urban,Thursday,No,30,No
+B222,Parrot,Juvenile,85,Leg Injury,Forest,Friday,Yes,156,Yes
+B223,Crow,Adult,130,Wing Fracture,Urban,Saturday,Yes,144,Yes
+B224,Falcon,Adult,990,Poisoning,Desert,Sunday,Yes,216,Yes
+B225,Pigeon,Juvenile,310,Head Trauma,Coastal,Monday,Yes,180,Yes
+B226,Sparrow,Adult,48,Minor Cut,Urban,Tuesday,Yes,108,Yes
+B227,Parrot,Chick,68,Dehydration,Forest,Wednesday,No,42,No
+B228,Crow,Adult,120,Leg Injury,Urban,Thursday,Yes,132,Yes
+B229,Falcon,Adult,985,Head Trauma,Desert,Friday,Yes,192,Yes
+B230,Pigeon,Adult,315,Dehydration,Coastal,Saturday,Yes,120,Yes
+B231,Sparrow,Juvenile,53,Poisoning,Urban,Sunday,Yes,84,Yes
+B232,Parrot,Adult,89,Minor Cut,Forest,Monday,Yes,156,Yes
+B233,Crow,Juvenile,140,Wing Fracture,Urban,Tuesday,Yes,144,Yes
+B234,Falcon,Adult,975,Leg Injury,Desert,Wednesday,Yes,210,Yes
+B235,Pigeon,Juvenile,295,Poisoning,Coastal,Thursday,Yes,132,Yes
+B236,Sparrow,Adult,46,Head Trauma,Urban,Friday,No,30,No
+B237,Parrot,Juvenile,92,Dehydration,Forest,Saturday,Yes,120,Yes
+B238,Crow,Adult,125,Minor Cut,Urban,Sunday,Yes,96,Yes
+B239,Falcon,Adult,940,Poisoning,Desert,Monday,Yes,180,Yes
+B240,Pigeon,Adult,300,Leg Injury,Coastal,Tuesday,Yes,156,Yes
+B241,Sparrow,Chick,33,Dehydration,Forest,Wednesday,No,36,No
+B242,Parrot,Adult,95,Head Trauma,Urban,Thursday,Yes,168,Yes
+B243,Crow,Juvenile,130,Minor Cut,Urban,Friday,Yes,132,Yes
+B244,Falcon,Adult,955,Leg Injury,Desert,Saturday,Yes,204,Yes
+B245,Pigeon,Juvenile,310,Dehydration,Coastal,Sunday,Yes,120,Yes
+B246,Sparrow,Juvenile,50,Wing Fracture,Urban,Monday,Yes,96,Yes
+B247,Parrot,Chick,72,Poisoning,Forest,Tuesday,Yes,84,Yes
+B248,Crow,Adult,120,Head Trauma,Urban,Wednesday,Yes,132,Yes
+B249,Falcon,Adult,980,Minor Cut,Desert,Thursday,Yes,216,Yes
+B250,Pigeon,Adult,315,Poisoning,Coastal,Friday,Yes,180,Yes
+B251,Sparrow,Adult,47,Leg Injury,Urban,Saturday,Yes,120,Yes
+B252,Parrot,Juvenile,87,Dehydration,Forest,Sunday,No,42,No
+B253,Crow,Adult,140,Wing Fracture,Urban,Monday,Yes,132,Yes
+B254,Falcon,Adult,965,Poisoning,Desert,Tuesday,Yes,204,Yes
+B255,Pigeon,Juvenile,320,Minor Cut,Coastal,Wednesday,Yes,156,Yes
+B256,Sparrow,Chick,34,Head Trauma,Forest,Thursday,No,30,No
+B257,Parrot,Adult,88,Leg Injury,Urban,Friday,Yes,132,Yes
+B258,Crow,Juvenile,135,Poisoning,Urban,Saturday,Yes,108,Yes
+B259,Falcon,Adult,995,Dehydration,Desert,Sunday,Yes,216,Yes
+B260,Pigeon,Adult,305,Head Trauma,Coastal,Monday,Yes,180,Yes
+B261,Sparrow,Juvenile,52,Minor Cut,Urban,Tuesday,Yes,84,Yes
+B262,Parrot,Chick,70,Dehydration,Forest,Wednesday,Yes,60,Yes
+B263,Crow,Adult,125,Leg Injury,Urban,Thursday,Yes,132,Yes
+B264,Falcon,Adult,985,Poisoning,Desert,Friday,Yes,204,Yes
+B265,Pigeon,Juvenile,300,Wing Fracture,Coastal,Saturday,Yes,156,Yes
+B266,Sparrow,Adult,48,Head Trauma,Urban,Sunday,No,36,No
+B267,Parrot,Juvenile,95,Poisoning,Forest,Monday,Yes,132,Yes
+B268,Crow,Adult,130,Dehydration,Urban,Tuesday,Yes,120,Yes
+B269,Falcon,Adult,965,Minor Cut,Desert,Wednesday,Yes,216,Yes
+B270,Pigeon,Adult,320,Leg Injury,Coastal,Thursday,Yes,180,Yes
+B271,Sparrow,Chick,37,Dehydration,Urban,Friday,No,30,No
+B272,Parrot,Adult,86,Head Trauma,Forest,Saturday,Yes,144,Yes
+B273,Crow,Juvenile,125,Wing Fracture,Urban,Sunday,Yes,156,Yes
+B274,Falcon,Adult,975,Poisoning,Desert,Monday,Yes,192,Yes
+B275,Pigeon,Juvenile,310,Dehydration,Coastal,Tuesday,Yes,132,Yes
+B276,Sparrow,Juvenile,54,Minor Cut,Urban,Wednesday,Yes,96,Yes
+B277,Parrot,Chick,69,Poisoning,Forest,Thursday,Yes,72,Yes
+B278,Crow,Adult,140,Head Trauma,Urban,Friday,Yes,132,Yes
+B279,Falcon,Adult,960,Leg Injury,Desert,Saturday,Yes,180,Yes
+B280,Pigeon,Adult,315,Minor Cut,Coastal,Sunday,Yes,156,Yes
+B281,Sparrow,Adult,49,Dehydration,Urban,Monday,Yes,84,Yes
+B282,Parrot,Juvenile,92,Wing Fracture,Forest,Tuesday,Yes,120,Yes
+B283,Crow,Adult,135,Poisoning,Urban,Wednesday,Yes,132,Yes
+B284,Falcon,Adult,970,Head Trauma,Desert,Thursday,Yes,216,Yes
+B285,Pigeon,Juvenile,300,Leg Injury,Coastal,Friday,Yes,168,Yes
+B286,Sparrow,Chick,35,Dehydration,Urban,Saturday,No,30,No
+B287,Parrot,Adult,90,Minor Cut,Forest,Sunday,Yes,108,Yes
+B288,Crow,Juvenile,120,Poisoning,Urban,Monday,Yes,132,Yes
+B289,Falcon,Adult,980,Dehydration,Desert,Tuesday,Yes,204,Yes
+B290,Pigeon,Adult,320,Wing Fracture,Coastal,Wednesday,Yes,180,Yes
+B291,Sparrow,Juvenile,51,Head Trauma,Urban,Thursday,Yes,84,Yes
+B292,Parrot,Chick,74,Leg Injury,Forest,Friday,Yes,60,Yes
+B293,Crow,Adult,125,Minor Cut,Urban,Saturday,Yes,120,Yes
+B294,Falcon,Adult,995,Poisoning,Desert,Sunday,Yes,220,Yes
+B295,Pigeon,Juvenile,310,Head Trauma,Coastal,Monday,Yes,132,Yes
+B296,Sparrow,Adult,47,Dehydration,Urban,Tuesday,Yes,84,Yes
+B297,Parrot,Juvenile,95,Wing Fracture,Forest,Wednesday,Yes,156,Yes
+B298,Crow,Adult,130,Leg Injury,Urban,Thursday,Yes,132,Yes
+B299,Falcon,Adult,965,Head Trauma,Desert,Friday,Yes,204,Yes
+B300,Pigeon,Adult,300,Poisoning,Coastal,Saturday,Yes,144,Yes
+B301,Sparrow,Chick,32,Minor Cut,Urban,Sunday,No,30,No
+B302,Parrot,Adult,89,Head Trauma,Forest,Monday,Yes,132,Yes
+B303,Crow,Juvenile,140,Dehydration,Urban,Tuesday,Yes,120,Yes
+B304,Falcon,Adult,980,Wing Fracture,Desert,Wednesday,Yes,192,Yes
+B305,Pigeon,Juvenile,295,Leg Injury,Coastal,Thursday,Yes,156,Yes
+B306,Sparrow,Juvenile,54,Poisoning,Urban,Friday,Yes,96,Yes
+B307,Parrot,Chick,71,Minor Cut,Forest,Saturday,Yes,72,Yes
+B308,Crow,Adult,130,Head Trauma,Urban,Sunday,Yes,144,Yes
+B309,Falcon,Adult,970,Poisoning,Desert,Monday,Yes,204,Yes
+B310,Pigeon,Adult,320,Dehydration,Coastal,Tuesday,Yes,132,Yes
+B311,Sparrow,Adult,48,Wing Fracture,Urban,Wednesday,Yes,84,Yes
+B312,Parrot,Juvenile,94,Head Trauma,Forest,Thursday,Yes,144,Yes
+B313,Crow,Adult,135,Minor Cut,Urban,Friday,Yes,132,Yes
+B314,Falcon,Adult,975,Dehydration,Desert,Saturday,Yes,216,Yes
+B315,Pigeon,Juvenile,310,Poisoning,Coastal,Sunday,Yes,180,Yes
+B316,Sparrow,Chick,37,Leg Injury,Urban,Monday,No,36,No
+B317,Parrot,Adult,88,Poisoning,Forest,Tuesday,Yes,108,Yes
+B318,Crow,Juvenile,125,Head Trauma,Urban,Wednesday,Yes,132,Yes
+B319,Falcon,Adult,990,Wing Fracture,Desert,Thursday,Yes,210,Yes
+B320,Pigeon,Adult,305,Minor Cut,Coastal,Friday,Yes,168,Yes
+B321,Sparrow,Juvenile,53,Dehydration,Urban,Saturday,Yes,84,Yes
+B322,Parrot,Chick,73,Leg Injury,Forest,Sunday,Yes,72,Yes
+B323,Crow,Adult,140,Head Trauma,Urban,Monday,Yes,132,Yes
+B324,Falcon,Adult,965,Poisoning,Desert,Tuesday,Yes,204,Yes
+B325,Pigeon,Juvenile,295,Dehydration,Coastal,Wednesday,Yes,120,Yes
+B326,Sparrow,Adult,45,Wing Fracture,Urban,Thursday,Yes,84,Yes
+B327,Parrot,Juvenile,91,Minor Cut,Forest,Friday,Yes,132,Yes
+B328,Crow,Adult,130,Poisoning,Urban,Saturday,Yes,156,Yes
+B329,Falcon,Adult,970,Head Trauma,Desert,Sunday,Yes,192,Yes
+B330,Pigeon,Adult,320,Leg Injury,Coastal,Monday,Yes,180,Yes
+B331,Sparrow,Chick,33,Dehydration,Urban,Tuesday,No,36,No
+B332,Parrot,Adult,87,Wing Fracture,Forest,Wednesday,Yes,120,Yes
+B333,Crow,Juvenile,140,Poisoning,Urban,Thursday,Yes,132,Yes
+B334,Falcon,Adult,960,Minor Cut,Desert,Friday,Yes,204,Yes
+B335,Pigeon,Juvenile,310,Head Trauma,Coastal,Saturday,Yes,156,Yes
+B336,Sparrow,Adult,48,Leg Injury,Urban,Sunday,Yes,108,Yes
+B337,Parrot,Juvenile,92,Dehydration,Forest,Monday,Yes,144,Yes
+B338,Crow,Adult,125,Minor Cut,Urban,Tuesday,Yes,132,Yes
+B339,Falcon,Adult,980,Poisoning,Desert,Wednesday,Yes,216,Yes
+B340,Pigeon,Adult,315,Dehydration,Coastal,Thursday,Yes,180,Yes
+B341,Sparrow,Juvenile,52,Head Trauma,Urban,Friday,Yes,96,Yes
+B342,Parrot,Chick,69,Poisoning,Forest,Saturday,No,42,No
+B343,Crow,Adult,130,Wing Fracture,Urban,Sunday,Yes,156,Yes
+B344,Falcon,Adult,975,Minor Cut,Desert,Monday,Yes,210,Yes
+B345,Pigeon,Juvenile,305,Leg Injury,Coastal,Tuesday,Yes,168,Yes
+B346,Sparrow,Adult,49,Poisoning,Urban,Wednesday,Yes,120,Yes
+B347,Parrot,Juvenile,98,Head Trauma,Forest,Thursday,Yes,144,Yes
+B348,Crow,Adult,135,Dehydration,Urban,Friday,Yes,132,Yes
+B349,Falcon,Adult,965,Leg Injury,Desert,Saturday,Yes,204,Yes
+B350,Pigeon,Adult,300,Minor Cut,Coastal,Sunday,Yes,132,Yes
+B351,Sparrow,Chick,36,Dehydration,Urban,Monday,No,36,No
+B352,Parrot,Adult,90,Poisoning,Forest,Tuesday,Yes,108,Yes
+B353,Crow,Juvenile,125,Minor Cut,Urban,Wednesday,Yes,120,Yes
+B354,Falcon,Adult,980,Head Trauma,Desert,Thursday,Yes,192,Yes
+B355,Pigeon,Juvenile,315,Dehydration,Coastal,Friday,Yes,180,Yes
+B356,Sparrow,Juvenile,51,Wing Fracture,Urban,Saturday,Yes,108,Yes
+B357,Parrot,Chick,74,Head Trauma,Forest,Sunday,Yes,84,Yes
+B358,Crow,Adult,140,Poisoning,Urban,Monday,Yes,132,Yes
+B359,Falcon,Adult,990,Minor Cut,Desert,Tuesday,Yes,204,Yes
+B360,Pigeon,Adult,305,Leg Injury,Coastal,Wednesday,Yes,132,Yes
+B361,Sparrow,Adult,47,Dehydration,Urban,Thursday,Yes,84,Yes
+B362,Parrot,Juvenile,95,Wing Fracture,Forest,Friday,Yes,120,Yes
+B363,Crow,Adult,125,Head Trauma,Urban,Saturday,Yes,156,Yes
+B364,Falcon,Adult,965,Poisoning,Desert,Sunday,Yes,216,Yes
+B365,Pigeon,Juvenile,310,Dehydration,Coastal,Monday,Yes,156,Yes
+B366,Sparrow,Chick,34,Leg Injury,Urban,Tuesday,No,42,No
+B367,Parrot,Adult,85,Minor Cut,Forest,Wednesday,Yes,108,Yes
+B368,Crow,Juvenile,135,Dehydration,Urban,Thursday,Yes,132,Yes
+B369,Falcon,Adult,970,Wing Fracture,Desert,Friday,Yes,192,Yes
+B370,Pigeon,Adult,320,Poisoning,Coastal,Saturday,Yes,168,Yes
+B371,Sparrow,Juvenile,50,Head Trauma,Urban,Sunday,Yes,96,Yes
+B372,Parrot,Chick,70,Poisoning,Forest,Monday,No,36,No
+B373,Crow,Adult,130,Leg Injury,Urban,Tuesday,Yes,144,Yes
+B374,Falcon,Adult,980,Minor Cut,Desert,Wednesday,Yes,204,Yes
+B375,Pigeon,Juvenile,295,Head Trauma,Coastal,Thursday,Yes,132,Yes
+B376,Sparrow,Adult,46,Dehydration,Urban,Friday,Yes,84,Yes
+B377,Parrot,Juvenile,92,Wing Fracture,Forest,Saturday,Yes,132,Yes
+B378,Crow,Adult,140,Minor Cut,Urban,Sunday,Yes,120,Yes
+B379,Falcon,Adult,960,Poisoning,Desert,Monday,Yes,204,Yes
+B380,Pigeon,Adult,310,Leg Injury,Coastal,Tuesday,Yes,156,Yes
+B381,Sparrow,Chick,31,Head Trauma,Urban,Wednesday,No,24,No
+B382,Parrot,Adult,88,Dehydration,Forest,Thursday,Yes,108,Yes
+B383,Crow,Juvenile,125,Minor Cut,Urban,Friday,Yes,132,Yes
+B384,Falcon,Adult,985,Poisoning,Desert,Saturday,Yes,204,Yes
+B385,Pigeon,Juvenile,310,Dehydration,Coastal,Sunday,Yes,168,Yes
+B386,Sparrow,Adult,49,Minor Cut,Urban,Monday,Yes,84,Yes
+B387,Parrot,Juvenile,95,Head Trauma,Forest,Tuesday,Yes,132,Yes
+B388,Crow,Adult,135,Poisoning,Urban,Wednesday,Yes,156,Yes
+B389,Falcon,Adult,970,Leg Injury,Desert,Thursday,Yes,204,Yes
+B390,Pigeon,Adult,315,Minor Cut,Coastal,Friday,Yes,132,Yes
+B391,Sparrow,Chick,33,Dehydration,Urban,Saturday,No,36,No
+B392,Parrot,Adult,90,Leg Injury,Forest,Sunday,Yes,120,Yes
+B393,Crow,Juvenile,130,Wing Fracture,Urban,Monday,Yes,144,Yes
+B394,Falcon,Adult,965,Head Trauma,Desert,Tuesday,Yes,216,Yes
+B395,Pigeon,Juvenile,300,Poisoning,Coastal,Wednesday,Yes,132,Yes
+B396,Sparrow,Adult,47,Dehydration,Urban,Thursday,Yes,96,Yes
+B397,Parrot,Juvenile,93,Minor Cut,Forest,Friday,Yes,132,Yes
+B398,Crow,Adult,125,Leg Injury,Urban,Saturday,Yes,144,Yes
+B399,Falcon,Adult,980,Poisoning,Desert,Sunday,Yes,192,Yes
+B400,Pigeon,Adult,310,Head Trauma,Coastal,Monday,Yes,156,Yes
+B401,Sparrow,Juvenile,55,Minor Cut,Urban,Tuesday,Yes,108,Yes
+B402,Parrot,Adult,90,Poisoning,Forest,Wednesday,Yes,156,Yes
+B403,Crow,Adult,125,Dehydration,Urban,Thursday,Yes,132,Yes
+B404,Falcon,Adult,950,Head Trauma,Desert,Friday,Yes,192,Yes
+B405,Pigeon,Juvenile,300,Wing Fracture,Coastal,Saturday,Yes,168,Yes
+B406,Sparrow,Chick,34,Leg Injury,Forest,Sunday,No,36,No
+B407,Parrot,Juvenile,88,Head Trauma,Urban,Monday,Yes,120,Yes
+B408,Crow,Adult,130,Minor Cut,Urban,Tuesday,Yes,132,Yes
+B409,Falcon,Adult,985,Poisoning,Desert,Wednesday,Yes,204,Yes
+B410,Pigeon,Adult,315,Leg Injury,Coastal,Thursday,Yes,180,Yes
+B411,Sparrow,Adult,47,Dehydration,Urban,Friday,Yes,84,Yes
+B412,Parrot,Chick,70,Wing Fracture,Forest,Saturday,Yes,60,Yes
+B413,Crow,Juvenile,125,Head Trauma,Urban,Sunday,No,48,No
+B414,Falcon,Adult,975,Minor Cut,Desert,Monday,Yes,210,Yes
+B415,Pigeon,Juvenile,310,Poisoning,Coastal,Tuesday,Yes,132,Yes
+B416,Sparrow,Juvenile,52,Leg Injury,Urban,Wednesday,Yes,96,Yes
+B417,Parrot,Adult,92,Dehydration,Forest,Thursday,Yes,144,Yes
+B418,Crow,Adult,140,Poisoning,Urban,Friday,No,42,No
+B419,Falcon,Adult,960,Head Trauma,Desert,Saturday,Yes,204,Yes
+B420,Pigeon,Adult,320,Minor Cut,Coastal,Sunday,Yes,132,Yes
+B421,Sparrow,Chick,35,Dehydration,Urban,Monday,No,30,No
+B422,Parrot,Juvenile,85,Leg Injury,Forest,Tuesday,Yes,156,Yes
+B423,Crow,Adult,130,Wing Fracture,Urban,Wednesday,Yes,144,Yes
+B424,Falcon,Adult,990,Poisoning,Desert,Thursday,Yes,216,Yes
+B425,Pigeon,Juvenile,310,Head Trauma,Coastal,Friday,Yes,180,Yes
+B426,Sparrow,Adult,48,Minor Cut,Urban,Saturday,Yes,108,Yes
+B427,Parrot,Chick,68,Dehydration,Forest,Sunday,No,42,No
+B428,Crow,Adult,120,Leg Injury,Urban,Monday,Yes,132,Yes
+B429,Falcon,Adult,985,Head Trauma,Desert,Tuesday,Yes,192,Yes
+B430,Pigeon,Adult,315,Dehydration,Coastal,Wednesday,Yes,120,Yes
+B431,Sparrow,Juvenile,53,Poisoning,Urban,Thursday,Yes,84,Yes
+B432,Parrot,Adult,89,Minor Cut,Forest,Friday,Yes,156,Yes
+B433,Crow,Juvenile,140,Wing Fracture,Urban,Saturday,Yes,144,Yes
+B434,Falcon,Adult,975,Leg Injury,Desert,Sunday,Yes,210,Yes
+B435,Pigeon,Juvenile,295,Poisoning,Coastal,Monday,Yes,132,Yes
+B436,Sparrow,Adult,46,Head Trauma,Urban,Tuesday,No,30,No
+B437,Parrot,Juvenile,92,Dehydration,Forest,Wednesday,Yes,120,Yes
+B438,Crow,Adult,125,Minor Cut,Urban,Thursday,Yes,96,Yes
+B439,Falcon,Adult,940,Poisoning,Desert,Friday,Yes,180,Yes
+B440,Pigeon,Adult,300,Leg Injury,Coastal,Saturday,Yes,156,Yes
+B441,Sparrow,Chick,33,Dehydration,Forest,Sunday,No,36,No
+B442,Parrot,Adult,95,Head Trauma,Urban,Monday,Yes,168,Yes
+B443,Crow,Juvenile,130,Minor Cut,Urban,Tuesday,Yes,132,Yes
+B444,Falcon,Adult,955,Leg Injury,Desert,Wednesday,Yes,204,Yes
+B445,Pigeon,Juvenile,310,Dehydration,Coastal,Thursday,Yes,120,Yes
+B446,Sparrow,Juvenile,50,Wing Fracture,Urban,Friday,Yes,96,Yes
+B447,Parrot,Chick,72,Poisoning,Forest,Saturday,Yes,84,Yes
+B448,Crow,Adult,120,Head Trauma,Urban,Sunday,Yes,132,Yes
+B449,Falcon,Adult,980,Minor Cut,Desert,Monday,Yes,216,Yes
+B450,Pigeon,Adult,315,Poisoning,Coastal,Tuesday,Yes,180,Yes
+B451,Sparrow,Adult,47,Leg Injury,Urban,Wednesday,Yes,120,Yes
+B452,Parrot,Juvenile,87,Dehydration,Forest,Thursday,No,42,No
+B453,Crow,Adult,140,Wing Fracture,Urban,Friday,Yes,132,Yes
+B454,Falcon,Adult,965,Poisoning,Desert,Saturday,Yes,204,Yes
+B455,Pigeon,Juvenile,320,Minor Cut,Coastal,Sunday,Yes,156,Yes
+B456,Sparrow,Chick,34,Head Trauma,Forest,Monday,No,30,No
+B457,Parrot,Adult,88,Leg Injury,Urban,Tuesday,Yes,132,Yes
+B458,Crow,Juvenile,135,Poisoning,Urban,Wednesday,Yes,108,Yes
+B459,Falcon,Adult,995,Dehydration,Desert,Thursday,Yes,216,Yes
+B460,Pigeon,Adult,305,Head Trauma,Coastal,Friday,Yes,180,Yes
+B461,Sparrow,Juvenile,52,Minor Cut,Urban,Saturday,Yes,84,Yes
+B462,Parrot,Chick,70,Dehydration,Forest,Sunday,Yes,60,Yes
+B463,Crow,Adult,125,Leg Injury,Urban,Monday,Yes,132,Yes
+B464,Falcon,Adult,985,Poisoning,Desert,Tuesday,Yes,204,Yes
+B465,Pigeon,Juvenile,300,Wing Fracture,Coastal,Wednesday,Yes,156,Yes
+B466,Sparrow,Adult,48,Head Trauma,Urban,Thursday,No,36,No
+B467,Parrot,Juvenile,95,Poisoning,Forest,Friday,Yes,132,Yes
+B468,Crow,Adult,130,Dehydration,Urban,Saturday,Yes,120,Yes
+B469,Falcon,Adult,965,Minor Cut,Desert,Sunday,Yes,216,Yes
+B470,Pigeon,Adult,320,Leg Injury,Coastal,Monday,Yes,180,Yes
+B471,Sparrow,Chick,37,Dehydration,Urban,Tuesday,No,30,No
+B472,Parrot,Adult,86,Head Trauma,Forest,Wednesday,Yes,144,Yes
+B473,Crow,Juvenile,125,Wing Fracture,Urban,Thursday,Yes,156,Yes
+B474,Falcon,Adult,975,Poisoning,Desert,Friday,Yes,192,Yes
+B475,Pigeon,Juvenile,310,Dehydration,Coastal,Saturday,Yes,132,Yes
+B476,Sparrow,Juvenile,54,Minor Cut,Urban,Sunday,Yes,96,Yes
+B477,Parrot,Chick,69,Poisoning,Forest,Monday,Yes,72,Yes
+B478,Crow,Adult,140,Head Trauma,Urban,Tuesday,Yes,132,Yes
+B479,Falcon,Adult,960,Leg Injury,Desert,Wednesday,Yes,180,Yes
+B480,Pigeon,Adult,315,Minor Cut,Coastal,Thursday,Yes,156,Yes
+B481,Sparrow,Adult,49,Dehydration,Urban,Friday,Yes,84,Yes
+B482,Parrot,Juvenile,92,Wing Fracture,Forest,Saturday,Yes,120,Yes
+B483,Crow,Adult,135,Poisoning,Urban,Sunday,Yes,132,Yes
+B484,Falcon,Adult,970,Head Trauma,Desert,Monday,Yes,216,Yes
+B485,Pigeon,Juvenile,300,Leg Injury,Coastal,Tuesday,Yes,168,Yes
+B486,Sparrow,Chick,35,Dehydration,Urban,Wednesday,No,30,No
+B487,Parrot,Adult,90,Minor Cut,Forest,Thursday,Yes,108,Yes
+B488,Crow,Juvenile,120,Poisoning,Urban,Friday,Yes,132,Yes
+B489,Falcon,Adult,980,Dehydration,Desert,Saturday,Yes,204,Yes
+B490,Pigeon,Adult,320,Wing Fracture,Coastal,Sunday,Yes,180,Yes
+B491,Sparrow,Juvenile,51,Head Trauma,Urban,Monday,Yes,84,Yes
+B492,Parrot,Chick,74,Leg Injury,Forest,Tuesday,Yes,60,Yes
+B493,Crow,Adult,125,Minor Cut,Urban,Wednesday,Yes,120,Yes
+B494,Falcon,Adult,995,Poisoning,Desert,Thursday,Yes,220,Yes
+B495,Pigeon,Juvenile,310,Head Trauma,Coastal,Friday,Yes,132,Yes
+B496,Sparrow,Adult,47,Dehydration,Urban,Saturday,Yes,84,Yes
+B497,Parrot,Juvenile,95,Wing Fracture,Forest,Sunday,Yes,156,Yes
+B498,Crow,Adult,130,Leg Injury,Urban,Monday,Yes,132,Yes
+B499,Falcon,Adult,965,Head Trauma,Desert,Tuesday,Yes,204,Yes
+B500,Pigeon,Adult,300,Poisoning,Coastal,Wednesday,Yes,144,Yes
+B501,Sparrow,Chick,32,Minor Cut,Urban,Thursday,No,30,No
+B502,Parrot,Adult,89,Head Trauma,Forest,Friday,Yes,132,Yes
+B503,Crow,Juvenile,140,Dehydration,Urban,Saturday,Yes,120,Yes
+B504,Falcon,Adult,980,Wing Fracture,Desert,Sunday,Yes,192,Yes
+B505,Pigeon,Juvenile,295,Leg Injury,Coastal,Monday,Yes,156,Yes
+B506,Sparrow,Juvenile,54,Poisoning,Urban,Tuesday,Yes,96,Yes
+B507,Parrot,Chick,71,Minor Cut,Forest,Wednesday,Yes,72,Yes
+B508,Crow,Adult,130,Head Trauma,Urban,Thursday,Yes,144,Yes
+B509,Falcon,Adult,970,Poisoning,Desert,Friday,Yes,204,Yes
+B510,Pigeon,Adult,320,Dehydration,Coastal,Saturday,Yes,132,Yes
+B511,Sparrow,Adult,48,Wing Fracture,Urban,Sunday,Yes,84,Yes
+B512,Parrot,Juvenile,94,Head Trauma,Forest,Monday,Yes,144,Yes
+B513,Crow,Adult,135,Minor Cut,Urban,Tuesday,Yes,132,Yes
+B514,Falcon,Adult,975,Dehydration,Desert,Wednesday,Yes,216,Yes
+B515,Pigeon,Juvenile,310,Poisoning,Coastal,Thursday,Yes,180,Yes
+B516,Sparrow,Chick,37,Leg Injury,Urban,Friday,No,36,No
+B517,Parrot,Adult,88,Poisoning,Forest,Saturday,Yes,108,Yes
+B518,Crow,Juvenile,125,Head Trauma,Urban,Sunday,Yes,132,Yes
+B519,Falcon,Adult,990,Wing Fracture,Desert,Monday,Yes,210,Yes
+B520,Pigeon,Adult,305,Minor Cut,Coastal,Tuesday,Yes,168,Yes
+B521,Sparrow,Juvenile,53,Dehydration,Urban,Wednesday,Yes,84,Yes
+B522,Parrot,Chick,73,Leg Injury,Forest,Thursday,Yes,72,Yes
+B523,Crow,Adult,140,Head Trauma,Urban,Friday,Yes,132,Yes
+B524,Falcon,Adult,965,Poisoning,Desert,Saturday,Yes,204,Yes
+B525,Pigeon,Juvenile,295,Dehydration,Coastal,Sunday,Yes,120,Yes
+B526,Sparrow,Adult,45,Wing Fracture,Urban,Monday,Yes,84,Yes
+B527,Parrot,Juvenile,91,Minor Cut,Forest,Tuesday,Yes,132,Yes
+B528,Crow,Adult,130,Poisoning,Urban,Wednesday,Yes,156,Yes
+B529,Falcon,Adult,970,Head Trauma,Desert,Thursday,Yes,192,Yes
+B530,Pigeon,Adult,320,Leg Injury,Coastal,Friday,Yes,180,Yes
+B531,Sparrow,Chick,33,Dehydration,Urban,Saturday,No,36,No
+B532,Parrot,Adult,87,Wing Fracture,Forest,Sunday,Yes,120,Yes
+B533,Crow,Juvenile,140,Poisoning,Urban,Monday,Yes,132,Yes
+B534,Falcon,Adult,960,Minor Cut,Desert,Tuesday,Yes,204,Yes
+B535,Pigeon,Juvenile,310,Head Trauma,Coastal,Wednesday,Yes,156,Yes
+B536,Sparrow,Adult,48,Leg Injury,Urban,Thursday,Yes,108,Yes
+B537,Parrot,Juvenile,92,Dehydration,Forest,Friday,Yes,144,Yes
+B538,Crow,Adult,125,Minor Cut,Urban,Saturday,Yes,132,Yes
+B539,Falcon,Adult,980,Poisoning,Desert,Sunday,Yes,216,Yes
+B540,Pigeon,Adult,315,Dehydration,Coastal,Monday,Yes,180,Yes
+B541,Sparrow,Juvenile,52,Head Trauma,Urban,Tuesday,Yes,96,Yes
+B542,Parrot,Chick,69,Poisoning,Forest,Wednesday,No,42,No
+B543,Crow,Adult,130,Wing Fracture,Urban,Thursday,Yes,156,Yes
+B544,Falcon,Adult,975,Minor Cut,Desert,Friday,Yes,210,Yes
+B545,Pigeon,Juvenile,305,Leg Injury,Coastal,Saturday,Yes,168,Yes
+B546,Sparrow,Adult,49,Poisoning,Urban,Sunday,Yes,120,Yes
+B547,Parrot,Juvenile,98,Head Trauma,Forest,Monday,Yes,144,Yes
+B548,Crow,Adult,135,Dehydration,Urban,Tuesday,Yes,132,Yes
+B549,Falcon,Adult,965,Leg Injury,Desert,Wednesday,Yes,204,Yes
+B550,Pigeon,Adult,300,Minor Cut,Coastal,Thursday,Yes,132,Yes
+B551,Sparrow,Chick,36,Dehydration,Urban,Friday,No,36,No
+B552,Parrot,Adult,90,Poisoning,Forest,Saturday,Yes,108,Yes
+B553,Crow,Juvenile,125,Minor Cut,Urban,Sunday,Yes,120,Yes
+B554,Falcon,Adult,980,Head Trauma,Desert,Monday,Yes,192,Yes
+B555,Pigeon,Juvenile,315,Dehydration,Coastal,Tuesday,Yes,180,Yes
+B556,Sparrow,Juvenile,51,Wing Fracture,Urban,Wednesday,Yes,108,Yes
+B557,Parrot,Chick,74,Head Trauma,Forest,Thursday,Yes,84,Yes
+B558,Crow,Adult,140,Poisoning,Urban,Friday,Yes,132,Yes
+B559,Falcon,Adult,990,Minor Cut,Desert,Saturday,Yes,204,Yes
+B560,Pigeon,Adult,305,Leg Injury,Coastal,Sunday,Yes,132,Yes
+B561,Sparrow,Adult,47,Dehydration,Urban,Monday,Yes,84,Yes
+B562,Parrot,Juvenile,95,Wing Fracture,Forest,Tuesday,Yes,120,Yes
+B563,Crow,Adult,125,Head Trauma,Urban,Wednesday,Yes,156,Yes
+B564,Falcon,Adult,965,Poisoning,Desert,Thursday,Yes,216,Yes
+B565,Pigeon,Juvenile,310,Dehydration,Coastal,Friday,Yes,156,Yes
+B566,Sparrow,Chick,34,Leg Injury,Urban,Saturday,No,42,No
+B567,Parrot,Adult,85,Minor Cut,Forest,Sunday,Yes,108,Yes
+B568,Crow,Juvenile,135,Dehydration,Urban,Monday,Yes,132,Yes
+B569,Falcon,Adult,970,Wing Fracture,Desert,Tuesday,Yes,192,Yes
+B570,Pigeon,Adult,320,Poisoning,Coastal,Wednesday,Yes,168,Yes
+B571,Sparrow,Juvenile,50,Head Trauma,Urban,Thursday,Yes,96,Yes
+B572,Parrot,Chick,70,Poisoning,Forest,Friday,No,36,No
+B573,Crow,Adult,130,Leg Injury,Urban,Saturday,Yes,144,Yes
+B574,Falcon,Adult,980,Minor Cut,Desert,Sunday,Yes,204,Yes
+B575,Pigeon,Juvenile,295,Head Trauma,Coastal,Monday,Yes,132,Yes
+B576,Sparrow,Adult,46,Dehydration,Urban,Tuesday,Yes,84,Yes
+B577,Parrot,Juvenile,92,Wing Fracture,Forest,Wednesday,Yes,132,Yes
+B578,Crow,Adult,140,Minor Cut,Urban,Thursday,Yes,120,Yes
+B579,Falcon,Adult,960,Poisoning,Desert,Friday,Yes,204,Yes
+B580,Pigeon,Adult,310,Leg Injury,Coastal,Saturday,Yes,156,Yes
+B581,Sparrow,Chick,31,Head Trauma,Urban,Sunday,No,24,No
+B582,Parrot,Adult,88,Dehydration,Forest,Monday,Yes,108,Yes
+B583,Crow,Juvenile,125,Minor Cut,Urban,Tuesday,Yes,132,Yes
+B584,Falcon,Adult,985,Poisoning,Desert,Wednesday,Yes,204,Yes
+B585,Pigeon,Juvenile,310,Dehydration,Coastal,Thursday,Yes,168,Yes
+B586,Sparrow,Adult,49,Minor Cut,Urban,Friday,Yes,84,Yes
+B587,Parrot,Juvenile,95,Head Trauma,Forest,Saturday,Yes,132,Yes
+B588,Crow,Adult,135,Poisoning,Urban,Sunday,Yes,156,Yes
+B589,Falcon,Adult,970,Leg Injury,Desert,Monday,Yes,204,Yes
+B590,Pigeon,Adult,315,Minor Cut,Coastal,Tuesday,Yes,132,Yes
+B591,Sparrow,Chick,33,Dehydration,Urban,Wednesday,No,36,No
+B592,Parrot,Adult,90,Leg Injury,Forest,Thursday,Yes,120,Yes
+B593,Crow,Juvenile,130,Wing Fracture,Urban,Friday,Yes,144,Yes
+B594,Falcon,Adult,965,Head Trauma,Desert,Saturday,Yes,216,Yes
+B595,Pigeon,Juvenile,300,Poisoning,Coastal,Sunday,Yes,132,Yes
+B596,Sparrow,Adult,47,Dehydration,Urban,Monday,Yes,96,Yes
+B597,Parrot,Juvenile,93,Minor Cut,Forest,Tuesday,Yes,132,Yes
+B598,Crow,Adult,125,Leg Injury,Urban,Wednesday,Yes,144,Yes
+B599,Falcon,Adult,980,Poisoning,Desert,Thursday,Yes,192,Yes
+B600,Pigeon,Adult,310,Head Trauma,Coastal,Friday,Yes,156,Yes
+B601,Sparrow,Juvenile,52,Minor Cut,Urban,Saturday,Yes,108,Yes
+B602,Parrot,Adult,91,Poisoning,Forest,Sunday,Yes,144,Yes
+B603,Crow,Adult,125,Dehydration,Urban,Monday,Yes,132,Yes
+B604,Falcon,Adult,950,Head Trauma,Desert,Tuesday,Yes,204,Yes
+B605,Pigeon,Juvenile,300,Wing Fracture,Coastal,Wednesday,Yes,168,Yes
+B606,Sparrow,Chick,33,Leg Injury,Forest,Thursday,No,36,No
+B607,Parrot,Juvenile,87,Head Trauma,Urban,Friday,Yes,108,Yes
+B608,Crow,Adult,130,Minor Cut,Urban,Saturday,Yes,144,Yes
+B609,Falcon,Adult,985,Poisoning,Desert,Sunday,Yes,204,Yes
+B610,Pigeon,Adult,315,Leg Injury,Coastal,Monday,Yes,180,Yes
+B611,Sparrow,Adult,46,Dehydration,Urban,Tuesday,Yes,84,Yes
+B612,Parrot,Chick,72,Wing Fracture,Forest,Wednesday,Yes,60,Yes
+B613,Crow,Juvenile,125,Head Trauma,Urban,Thursday,No,48,No
+B614,Falcon,Adult,975,Minor Cut,Desert,Friday,Yes,210,Yes
+B615,Pigeon,Juvenile,310,Poisoning,Coastal,Saturday,Yes,132,Yes
+B616,Sparrow,Juvenile,54,Leg Injury,Urban,Sunday,Yes,96,Yes
+B617,Parrot,Adult,93,Dehydration,Forest,Monday,Yes,144,Yes
+B618,Crow,Adult,140,Poisoning,Urban,Tuesday,No,42,No
+B619,Falcon,Adult,960,Head Trauma,Desert,Wednesday,Yes,204,Yes
+B620,Pigeon,Adult,320,Minor Cut,Coastal,Thursday,Yes,132,Yes
+B621,Sparrow,Chick,35,Dehydration,Urban,Friday,No,30,No
+B622,Parrot,Juvenile,85,Leg Injury,Forest,Saturday,Yes,156,Yes
+B623,Crow,Adult,130,Wing Fracture,Urban,Sunday,Yes,144,Yes
+B624,Falcon,Adult,990,Poisoning,Desert,Monday,Yes,216,Yes
+B625,Pigeon,Juvenile,310,Head Trauma,Coastal,Tuesday,Yes,180,Yes
+B626,Sparrow,Adult,48,Minor Cut,Urban,Wednesday,Yes,108,Yes
+B627,Parrot,Chick,68,Dehydration,Forest,Thursday,No,42,No
+B628,Crow,Adult,120,Leg Injury,Urban,Friday,Yes,132,Yes
+B629,Falcon,Adult,985,Head Trauma,Desert,Saturday,Yes,192,Yes
+B630,Pigeon,Adult,315,Dehydration,Coastal,Sunday,Yes,120,Yes
+B631,Sparrow,Juvenile,53,Poisoning,Urban,Monday,Yes,84,Yes
+B632,Parrot,Adult,89,Minor Cut,Forest,Tuesday,Yes,156,Yes
+B633,Crow,Juvenile,140,Wing Fracture,Urban,Wednesday,Yes,144,Yes
+B634,Falcon,Adult,975,Leg Injury,Desert,Thursday,Yes,210,Yes
+B635,Pigeon,Juvenile,295,Poisoning,Coastal,Friday,Yes,132,Yes
+B636,Sparrow,Adult,46,Head Trauma,Urban,Saturday,No,30,No
+B637,Parrot,Juvenile,92,Dehydration,Forest,Sunday,Yes,120,Yes
+B638,Crow,Adult,125,Minor Cut,Urban,Monday,Yes,96,Yes
+B639,Falcon,Adult,940,Poisoning,Desert,Tuesday,Yes,180,Yes
+B640,Pigeon,Adult,300,Leg Injury,Coastal,Wednesday,Yes,156,Yes
+B641,Sparrow,Chick,33,Dehydration,Forest,Thursday,No,36,No
+B642,Parrot,Adult,95,Head Trauma,Urban,Friday,Yes,168,Yes
+B643,Crow,Juvenile,130,Minor Cut,Urban,Saturday,Yes,132,Yes
+B644,Falcon,Adult,955,Leg Injury,Desert,Sunday,Yes,204,Yes
+B645,Pigeon,Juvenile,310,Dehydration,Coastal,Monday,Yes,120,Yes
+B646,Sparrow,Juvenile,50,Wing Fracture,Urban,Tuesday,Yes,96,Yes
+B647,Parrot,Chick,72,Poisoning,Forest,Wednesday,Yes,84,Yes
+B648,Crow,Adult,120,Head Trauma,Urban,Thursday,Yes,132,Yes
+B649,Falcon,Adult,980,Minor Cut,Desert,Friday,Yes,216,Yes
+B650,Pigeon,Adult,315,Poisoning,Coastal,Saturday,Yes,180,Yes
+B651,Sparrow,Adult,47,Leg Injury,Urban,Sunday,Yes,120,Yes
+B652,Parrot,Juvenile,87,Dehydration,Forest,Monday,No,42,No
+B653,Crow,Adult,140,Wing Fracture,Urban,Tuesday,Yes,132,Yes
+B654,Falcon,Adult,965,Poisoning,Desert,Wednesday,Yes,204,Yes
+B655,Pigeon,Juvenile,320,Minor Cut,Coastal,Thursday,Yes,156,Yes
+B656,Sparrow,Chick,34,Head Trauma,Forest,Friday,No,30,No
+B657,Parrot,Adult,88,Leg Injury,Urban,Saturday,Yes,132,Yes
+B658,Crow,Juvenile,135,Poisoning,Urban,Sunday,Yes,108,Yes
+B659,Falcon,Adult,995,Dehydration,Desert,Monday,Yes,216,Yes
+B660,Pigeon,Adult,305,Head Trauma,Coastal,Tuesday,Yes,180,Yes
+B661,Sparrow,Juvenile,52,Minor Cut,Urban,Wednesday,Yes,84,Yes
+B662,Parrot,Chick,70,Dehydration,Forest,Thursday,Yes,60,Yes
+B663,Crow,Adult,125,Leg Injury,Urban,Friday,Yes,132,Yes
+B664,Falcon,Adult,985,Poisoning,Desert,Saturday,Yes,204,Yes
+B665,Pigeon,Juvenile,300,Wing Fracture,Coastal,Sunday,Yes,156,Yes
+B666,Sparrow,Adult,48,Head Trauma,Urban,Monday,No,36,No
+B667,Parrot,Juvenile,95,Poisoning,Forest,Tuesday,Yes,132,Yes
+B668,Crow,Adult,130,Dehydration,Urban,Wednesday,Yes,120,Yes
+B669,Falcon,Adult,965,Minor Cut,Desert,Thursday,Yes,216,Yes
+B670,Pigeon,Adult,320,Leg Injury,Coastal,Friday,Yes,180,Yes
+B671,Sparrow,Chick,37,Dehydration,Urban,Saturday,No,30,No
+B672,Parrot,Adult,86,Head Trauma,Forest,Sunday,Yes,144,Yes
+B673,Crow,Juvenile,125,Wing Fracture,Urban,Monday,Yes,156,Yes
+B674,Falcon,Adult,975,Poisoning,Desert,Tuesday,Yes,192,Yes
+B675,Pigeon,Juvenile,310,Dehydration,Coastal,Wednesday,Yes,132,Yes
+B676,Sparrow,Juvenile,54,Minor Cut,Urban,Thursday,Yes,96,Yes
+B677,Parrot,Chick,69,Poisoning,Forest,Friday,Yes,72,Yes
+B678,Crow,Adult,140,Head Trauma,Urban,Saturday,Yes,132,Yes
+B679,Falcon,Adult,960,Leg Injury,Desert,Sunday,Yes,180,Yes
+B680,Pigeon,Adult,315,Minor Cut,Coastal,Monday,Yes,156,Yes
+B681,Sparrow,Adult,49,Dehydration,Urban,Tuesday,Yes,84,Yes
+B682,Parrot,Juvenile,92,Wing Fracture,Forest,Wednesday,Yes,120,Yes
+B683,Crow,Adult,135,Poisoning,Urban,Thursday,Yes,132,Yes
+B684,Falcon,Adult,970,Head Trauma,Desert,Friday,Yes,216,Yes
+B685,Pigeon,Juvenile,300,Leg Injury,Coastal,Saturday,Yes,168,Yes
+B686,Sparrow,Chick,35,Dehydration,Urban,Sunday,No,30,No
+B687,Parrot,Adult,90,Minor Cut,Forest,Monday,Yes,108,Yes
+B688,Crow,Juvenile,120,Poisoning,Urban,Tuesday,Yes,132,Yes
+B689,Falcon,Adult,980,Dehydration,Desert,Wednesday,Yes,204,Yes
+B690,Pigeon,Adult,320,Wing Fracture,Coastal,Thursday,Yes,180,Yes
+B691,Sparrow,Juvenile,51,Head Trauma,Urban,Friday,Yes,84,Yes
+B692,Parrot,Chick,74,Leg Injury,Forest,Saturday,Yes,60,Yes
+B693,Crow,Adult,125,Minor Cut,Urban,Sunday,Yes,120,Yes
+B694,Falcon,Adult,995,Poisoning,Desert,Monday,Yes,220,Yes
+B695,Pigeon,Juvenile,310,Head Trauma,Coastal,Tuesday,Yes,132,Yes
+B696,Sparrow,Adult,47,Dehydration,Urban,Wednesday,Yes,84,Yes
+B697,Parrot,Juvenile,95,Wing Fracture,Forest,Thursday,Yes,156,Yes
+B698,Crow,Adult,130,Leg Injury,Urban,Friday,Yes,132,Yes
+B699,Falcon,Adult,965,Head Trauma,Desert,Saturday,Yes,204,Yes
+B700,Pigeon,Adult,300,Poisoning,Coastal,Sunday,Yes,144,Yes
+B701,Sparrow,Chick,32,Minor Cut,Urban,Monday,No,30,No
+B702,Parrot,Adult,89,Head Trauma,Forest,Tuesday,Yes,132,Yes
+B703,Crow,Juvenile,140,Dehydration,Urban,Wednesday,Yes,120,Yes
+B704,Falcon,Adult,980,Wing Fracture,Desert,Thursday,Yes,192,Yes
+B705,Pigeon,Juvenile,295,Leg Injury,Coastal,Friday,Yes,156,Yes
+B706,Sparrow,Juvenile,54,Poisoning,Urban,Saturday,Yes,96,Yes
+B707,Parrot,Chick,71,Minor Cut,Forest,Sunday,Yes,72,Yes
+B708,Crow,Adult,130,Head Trauma,Urban,Monday,Yes,144,Yes
+B709,Falcon,Adult,970,Poisoning,Desert,Tuesday,Yes,204,Yes
+B710,Pigeon,Adult,320,Dehydration,Coastal,Wednesday,Yes,132,Yes
+B711,Sparrow,Adult,48,Wing Fracture,Urban,Thursday,Yes,84,Yes
+B712,Parrot,Juvenile,94,Head Trauma,Forest,Friday,Yes,144,Yes
+B713,Crow,Adult,135,Minor Cut,Urban,Saturday,Yes,132,Yes
+B714,Falcon,Adult,975,Dehydration,Desert,Sunday,Yes,216,Yes
+B715,Pigeon,Juvenile,310,Poisoning,Coastal,Monday,Yes,180,Yes
+B716,Sparrow,Chick,37,Leg Injury,Urban,Tuesday,No,36,No
+B717,Parrot,Adult,88,Poisoning,Forest,Wednesday,Yes,108,Yes
+B718,Crow,Juvenile,125,Head Trauma,Urban,Thursday,Yes,132,Yes
+B719,Falcon,Adult,990,Wing Fracture,Desert,Friday,Yes,210,Yes
+B720,Pigeon,Adult,305,Minor Cut,Coastal,Saturday,Yes,168,Yes
+B721,Sparrow,Juvenile,53,Dehydration,Urban,Sunday,Yes,84,Yes
+B722,Parrot,Chick,73,Leg Injury,Forest,Monday,Yes,72,Yes
+B723,Crow,Adult,140,Head Trauma,Urban,Tuesday,Yes,132,Yes
+B724,Falcon,Adult,965,Poisoning,Desert,Wednesday,Yes,204,Yes
+B725,Pigeon,Juvenile,295,Dehydration,Coastal,Thursday,Yes,120,Yes
+B726,Sparrow,Adult,45,Wing Fracture,Urban,Friday,Yes,84,Yes
+B727,Parrot,Juvenile,91,Minor Cut,Forest,Saturday,Yes,132,Yes
+B728,Crow,Adult,130,Poisoning,Urban,Sunday,Yes,156,Yes
+B729,Falcon,Adult,970,Head Trauma,Desert,Monday,Yes,192,Yes
+B730,Pigeon,Adult,320,Leg Injury,Coastal,Tuesday,Yes,180,Yes
+B731,Sparrow,Chick,33,Dehydration,Urban,Wednesday,No,36,No
+B732,Parrot,Adult,87,Wing Fracture,Forest,Thursday,Yes,120,Yes
+B733,Crow,Juvenile,140,Poisoning,Urban,Friday,Yes,132,Yes
+B734,Falcon,Adult,960,Minor Cut,Desert,Saturday,Yes,204,Yes
+B735,Pigeon,Juvenile,310,Head Trauma,Coastal,Sunday,Yes,156,Yes
+B736,Sparrow,Adult,48,Leg Injury,Urban,Monday,Yes,108,Yes
+B737,Parrot,Juvenile,92,Dehydration,Forest,Tuesday,Yes,144,Yes
+B738,Crow,Adult,125,Minor Cut,Urban,Wednesday,Yes,132,Yes
+B739,Falcon,Adult,980,Poisoning,Desert,Thursday,Yes,216,Yes
+B740,Pigeon,Adult,315,Dehydration,Coastal,Friday,Yes,180,Yes
+B741,Sparrow,Juvenile,52,Head Trauma,Urban,Saturday,Yes,96,Yes
+B742,Parrot,Chick,69,Poisoning,Forest,Sunday,No,42,No
+B743,Crow,Adult,130,Wing Fracture,Urban,Monday,Yes,156,Yes
+B744,Falcon,Adult,975,Minor Cut,Desert,Tuesday,Yes,210,Yes
+B745,Pigeon,Juvenile,305,Leg Injury,Coastal,Wednesday,Yes,168,Yes
+B746,Sparrow,Adult,49,Poisoning,Urban,Thursday,Yes,120,Yes
+B747,Parrot,Juvenile,98,Head Trauma,Forest,Friday,Yes,144,Yes
+B748,Crow,Adult,135,Dehydration,Urban,Saturday,Yes,132,Yes
+B749,Falcon,Adult,965,Leg Injury,Desert,Sunday,Yes,204,Yes
+B750,Pigeon,Adult,300,Minor Cut,Coastal,Monday,Yes,132,Yes
+B751,Sparrow,Chick,36,Dehydration,Urban,Tuesday,No,36,No
+B752,Parrot,Adult,90,Poisoning,Forest,Wednesday,Yes,108,Yes
+B753,Crow,Juvenile,125,Minor Cut,Urban,Thursday,Yes,120,Yes
+B754,Falcon,Adult,980,Head Trauma,Desert,Friday,Yes,192,Yes
+B755,Pigeon,Juvenile,315,Dehydration,Coastal,Saturday,Yes,180,Yes
+B756,Sparrow,Juvenile,51,Wing Fracture,Urban,Sunday,Yes,108,Yes
+B757,Parrot,Chick,74,Head Trauma,Forest,Monday,Yes,84,Yes
+B758,Crow,Adult,140,Poisoning,Urban,Tuesday,Yes,132,Yes
+B759,Falcon,Adult,990,Minor Cut,Desert,Wednesday,Yes,204,Yes
+B760,Pigeon,Adult,305,Leg Injury,Coastal,Thursday,Yes,132,Yes
+B761,Sparrow,Adult,47,Dehydration,Urban,Friday,Yes,84,Yes
+B762,Parrot,Juvenile,95,Wing Fracture,Forest,Saturday,Yes,120,Yes
+B763,Crow,Adult,125,Head Trauma,Urban,Sunday,Yes,156,Yes
+B764,Falcon,Adult,965,Poisoning,Desert,Monday,Yes,216,Yes
+B765,Pigeon,Juvenile,310,Dehydration,Coastal,Tuesday,Yes,156,Yes
+B766,Sparrow,Chick,34,Leg Injury,Urban,Wednesday,No,42,No
+B767,Parrot,Adult,85,Minor Cut,Forest,Thursday,Yes,108,Yes
+B768,Crow,Juvenile,135,Dehydration,Urban,Friday,Yes,132,Yes
+B769,Falcon,Adult,970,Wing Fracture,Desert,Saturday,Yes,192,Yes
+B770,Pigeon,Adult,320,Poisoning,Coastal,Sunday,Yes,168,Yes
+B771,Sparrow,Juvenile,50,Head Trauma,Urban,Monday,Yes,96,Yes
+B772,Parrot,Chick,70,Poisoning,Forest,Tuesday,No,36,No
+B773,Crow,Adult,130,Leg Injury,Urban,Wednesday,Yes,144,Yes
+B774,Falcon,Adult,980,Minor Cut,Desert,Thursday,Yes,204,Yes
+B775,Pigeon,Juvenile,295,Head Trauma,Coastal,Friday,Yes,132,Yes
+B776,Sparrow,Adult,46,Dehydration,Urban,Saturday,Yes,84,Yes
+B777,Parrot,Juvenile,92,Wing Fracture,Forest,Sunday,Yes,132,Yes
+B778,Crow,Adult,140,Minor Cut,Urban,Monday,Yes,120,Yes
+B779,Falcon,Adult,960,Poisoning,Desert,Tuesday,Yes,204,Yes
+B780,Pigeon,Adult,310,Leg Injury,Coastal,Wednesday,Yes,156,Yes
+B781,Sparrow,Chick,31,Head Trauma,Urban,Thursday,No,24,No
+B782,Parrot,Adult,88,Dehydration,Forest,Friday,Yes,108,Yes
+B783,Crow,Juvenile,125,Minor Cut,Urban,Saturday,Yes,132,Yes
+B784,Falcon,Adult,985,Poisoning,Desert,Sunday,Yes,204,Yes
+B785,Pigeon,Juvenile,310,Dehydration,Coastal,Monday,Yes,168,Yes
+B786,Sparrow,Adult,49,Minor Cut,Urban,Tuesday,Yes,84,Yes
+B787,Parrot,Juvenile,95,Head Trauma,Forest,Wednesday,Yes,132,Yes
+B788,Crow,Adult,135,Poisoning,Urban,Thursday,Yes,156,Yes
+B789,Falcon,Adult,970,Leg Injury,Desert,Friday,Yes,204,Yes
+B790,Pigeon,Adult,315,Minor Cut,Coastal,Saturday,Yes,132,Yes
+B791,Sparrow,Chick,33,Dehydration,Urban,Sunday,No,36,No
+B792,Parrot,Adult,90,Leg Injury,Forest,Monday,Yes,120,Yes
+B793,Crow,Juvenile,130,Wing Fracture,Urban,Tuesday,Yes,144,Yes
+B794,Falcon,Adult,965,Head Trauma,Desert,Wednesday,Yes,216,Yes
+B795,Pigeon,Juvenile,300,Poisoning,Coastal,Thursday,Yes,132,Yes
+B796,Sparrow,Adult,47,Dehydration,Urban,Friday,Yes,96,Yes
+B797,Parrot,Juvenile,93,Minor Cut,Forest,Saturday,Yes,132,Yes
+B798,Crow,Adult,125,Leg Injury,Urban,Sunday,Yes,144,Yes
+B799,Falcon,Adult,980,Poisoning,Desert,Monday,Yes,192,Yes
+B800,Pigeon,Adult,310,Head Trauma,Coastal,Tuesday,Yes,156,Yes
+B801,Sparrow,Juvenile,52,Minor Cut,Urban,Wednesday,Yes,108,Yes
+B802,Parrot,Adult,91,Poisoning,Forest,Thursday,Yes,144,Yes
+B803,Crow,Adult,125,Dehydration,Urban,Friday,Yes,132,Yes
+B804,Falcon,Adult,950,Head Trauma,Desert,Saturday,Yes,204,Yes
+B805,Pigeon,Juvenile,300,Wing Fracture,Coastal,Sunday,Yes,168,Yes
+B806,Sparrow,Chick,33,Leg Injury,Forest,Monday,No,36,No
+B807,Parrot,Juvenile,87,Head Trauma,Urban,Tuesday,Yes,108,Yes
+B808,Crow,Adult,130,Minor Cut,Urban,Wednesday,Yes,144,Yes
+B809,Falcon,Adult,985,Poisoning,Desert,Thursday,Yes,204,Yes
+B810,Pigeon,Adult,315,Leg Injury,Coastal,Friday,Yes,180,Yes
+B811,Sparrow,Adult,46,Dehydration,Urban,Saturday,Yes,84,Yes
+B812,Parrot,Chick,72,Wing Fracture,Forest,Sunday,Yes,60,Yes
+B813,Crow,Juvenile,125,Head Trauma,Urban,Monday,No,48,No
+B814,Falcon,Adult,975,Minor Cut,Desert,Tuesday,Yes,210,Yes
+B815,Pigeon,Juvenile,310,Poisoning,Coastal,Wednesday,Yes,132,Yes
+B816,Sparrow,Juvenile,54,Leg Injury,Urban,Thursday,Yes,96,Yes
+B817,Parrot,Adult,93,Dehydration,Forest,Friday,Yes,144,Yes
+B818,Crow,Adult,140,Poisoning,Urban,Saturday,No,42,No
+B819,Falcon,Adult,960,Head Trauma,Desert,Sunday,Yes,204,Yes
+B820,Pigeon,Adult,320,Minor Cut,Coastal,Monday,Yes,132,Yes
+B821,Sparrow,Chick,35,Dehydration,Urban,Tuesday,No,30,No
+B822,Parrot,Juvenile,85,Leg Injury,Forest,Wednesday,Yes,156,Yes
+B823,Crow,Adult,130,Wing Fracture,Urban,Thursday,Yes,144,Yes
+B824,Falcon,Adult,990,Poisoning,Desert,Friday,Yes,216,Yes
+B825,Pigeon,Juvenile,310,Head Trauma,Coastal,Saturday,Yes,180,Yes
+B826,Sparrow,Adult,48,Minor Cut,Urban,Sunday,Yes,108,Yes
+B827,Parrot,Chick,68,Dehydration,Forest,Monday,No,42,No
+B828,Crow,Adult,120,Leg Injury,Urban,Tuesday,Yes,132,Yes
+B829,Falcon,Adult,985,Head Trauma,Desert,Wednesday,Yes,192,Yes
+B830,Pigeon,Adult,315,Dehydration,Coastal,Thursday,Yes,120,Yes
+B831,Sparrow,Juvenile,53,Poisoning,Urban,Friday,Yes,84,Yes
+B832,Parrot,Adult,89,Minor Cut,Forest,Saturday,Yes,156,Yes
+B833,Crow,Juvenile,140,Wing Fracture,Urban,Sunday,Yes,144,Yes
+B834,Falcon,Adult,975,Leg Injury,Desert,Monday,Yes,210,Yes
+B835,Pigeon,Juvenile,295,Poisoning,Coastal,Tuesday,Yes,132,Yes
+B836,Sparrow,Adult,46,Head Trauma,Urban,Wednesday,No,30,No
+B837,Parrot,Juvenile,92,Dehydration,Forest,Thursday,Yes,120,Yes
+B838,Crow,Adult,125,Minor Cut,Urban,Friday,Yes,96,Yes
+B839,Falcon,Adult,940,Poisoning,Desert,Saturday,Yes,180,Yes
+B840,Pigeon,Adult,300,Leg Injury,Coastal,Sunday,Yes,156,Yes
+B841,Sparrow,Chick,33,Dehydration,Forest,Monday,No,36,No
+B842,Parrot,Adult,95,Head Trauma,Urban,Tuesday,Yes,168,Yes
+B843,Crow,Juvenile,130,Minor Cut,Urban,Wednesday,Yes,132,Yes
+B844,Falcon,Adult,955,Leg Injury,Desert,Thursday,Yes,204,Yes
+B845,Pigeon,Juvenile,310,Dehydration,Coastal,Friday,Yes,120,Yes
+B846,Sparrow,Juvenile,50,Wing Fracture,Urban,Saturday,Yes,96,Yes
+B847,Parrot,Chick,72,Poisoning,Forest,Sunday,Yes,84,Yes
+B848,Crow,Adult,120,Head Trauma,Urban,Monday,Yes,132,Yes
+B849,Falcon,Adult,980,Minor Cut,Desert,Tuesday,Yes,216,Yes
+B850,Pigeon,Adult,315,Poisoning,Coastal,Wednesday,Yes,180,Yes
+B851,Sparrow,Adult,47,Leg Injury,Urban,Thursday,Yes,120,Yes
+B852,Parrot,Juvenile,87,Dehydration,Forest,Friday,No,42,No
+B853,Crow,Adult,140,Wing Fracture,Urban,Saturday,Yes,132,Yes
+B854,Falcon,Adult,965,Poisoning,Desert,Sunday,Yes,204,Yes
+B855,Pigeon,Juvenile,320,Minor Cut,Coastal,Monday,Yes,156,Yes
+B856,Sparrow,Chick,34,Head Trauma,Forest,Tuesday,No,30,No
+B857,Parrot,Adult,88,Leg Injury,Urban,Wednesday,Yes,132,Yes
+B858,Crow,Juvenile,135,Poisoning,Urban,Thursday,Yes,108,Yes
+B859,Falcon,Adult,995,Dehydration,Desert,Friday,Yes,216,Yes
+B860,Pigeon,Adult,305,Head Trauma,Coastal,Saturday,Yes,180,Yes
+B861,Sparrow,Juvenile,52,Minor Cut,Urban,Sunday,Yes,84,Yes
+B862,Parrot,Chick,70,Dehydration,Forest,Monday,Yes,60,Yes
+B863,Crow,Adult,125,Leg Injury,Urban,Tuesday,Yes,132,Yes
+B864,Falcon,Adult,985,Poisoning,Desert,Wednesday,Yes,204,Yes
+B865,Pigeon,Juvenile,300,Wing Fracture,Coastal,Thursday,Yes,156,Yes
+B866,Sparrow,Adult,48,Head Trauma,Urban,Friday,No,36,No
+B867,Parrot,Juvenile,95,Poisoning,Forest,Saturday,Yes,132,Yes
+B868,Crow,Adult,130,Dehydration,Urban,Sunday,Yes,120,Yes
+B869,Falcon,Adult,965,Minor Cut,Desert,Monday,Yes,216,Yes
+B870,Pigeon,Adult,320,Leg Injury,Coastal,Tuesday,Yes,180,Yes
+B871,Sparrow,Chick,37,Dehydration,Urban,Wednesday,No,30,No
+B872,Parrot,Adult,86,Head Trauma,Forest,Thursday,Yes,144,Yes
+B873,Crow,Juvenile,125,Wing Fracture,Urban,Friday,Yes,156,Yes
+B874,Falcon,Adult,975,Poisoning,Desert,Saturday,Yes,192,Yes
+B875,Pigeon,Juvenile,310,Dehydration,Coastal,Sunday,Yes,132,Yes
+B876,Sparrow,Juvenile,54,Minor Cut,Urban,Monday,Yes,96,Yes
+B877,Parrot,Chick,69,Poisoning,Forest,Tuesday,Yes,72,Yes
+B878,Crow,Adult,140,Head Trauma,Urban,Wednesday,Yes,132,Yes
+B879,Falcon,Adult,960,Leg Injury,Desert,Thursday,Yes,180,Yes
+B880,Pigeon,Adult,315,Minor Cut,Coastal,Friday,Yes,156,Yes
+B881,Sparrow,Adult,49,Dehydration,Urban,Saturday,Yes,84,Yes
+B882,Parrot,Juvenile,92,Wing Fracture,Forest,Sunday,Yes,120,Yes
+B883,Crow,Adult,135,Poisoning,Urban,Monday,Yes,132,Yes
+B884,Falcon,Adult,970,Head Trauma,Desert,Tuesday,Yes,216,Yes
+B885,Pigeon,Juvenile,300,Leg Injury,Coastal,Wednesday,Yes,168,Yes
+B886,Sparrow,Chick,35,Dehydration,Urban,Thursday,No,30,No
+B887,Parrot,Adult,90,Minor Cut,Forest,Friday,Yes,108,Yes
+B888,Crow,Juvenile,120,Poisoning,Urban,Saturday,Yes,132,Yes
+B889,Falcon,Adult,980,Dehydration,Desert,Sunday,Yes,204,Yes
+B890,Pigeon,Adult,320,Wing Fracture,Coastal,Monday,Yes,180,Yes
+B891,Sparrow,Juvenile,51,Head Trauma,Urban,Tuesday,Yes,84,Yes
+B892,Parrot,Chick,74,Leg Injury,Forest,Wednesday,Yes,60,Yes
+B893,Crow,Adult,125,Minor Cut,Urban,Thursday,Yes,120,Yes
+B894,Falcon,Adult,995,Poisoning,Desert,Friday,Yes,220,Yes
+B895,Pigeon,Juvenile,310,Head Trauma,Coastal,Saturday,Yes,132,Yes
+B896,Sparrow,Adult,47,Dehydration,Urban,Sunday,Yes,84,Yes
+B897,Parrot,Juvenile,95,Wing Fracture,Forest,Monday,Yes,156,Yes
+B898,Crow,Adult,130,Leg Injury,Urban,Tuesday,Yes,132,Yes
+B899,Falcon,Adult,965,Head Trauma,Desert,Wednesday,Yes,204,Yes
+B900,Pigeon,Adult,300,Poisoning,Coastal,Thursday,Yes,144,Yes
+B901,Sparrow,Chick,32,Minor Cut,Urban,Friday,No,30,No
+B902,Parrot,Adult,88,Head Trauma,Forest,Saturday,Yes,132,Yes
+B903,Crow,Juvenile,135,Dehydration,Urban,Sunday,Yes,120,Yes
+B904,Falcon,Adult,980,Wing Fracture,Desert,Monday,Yes,210,Yes
+B905,Pigeon,Juvenile,295,Leg Injury,Coastal,Tuesday,Yes,156,Yes
+B906,Sparrow,Juvenile,54,Poisoning,Urban,Wednesday,Yes,96,Yes
+B907,Parrot,Chick,71,Minor Cut,Forest,Thursday,Yes,72,Yes
+B908,Crow,Adult,130,Head Trauma,Urban,Friday,Yes,144,Yes
+B909,Falcon,Adult,970,Poisoning,Desert,Saturday,Yes,204,Yes
+B910,Pigeon,Adult,320,Dehydration,Coastal,Sunday,Yes,132,Yes
+B911,Sparrow,Adult,48,Wing Fracture,Urban,Monday,Yes,84,Yes
+B912,Parrot,Juvenile,94,Head Trauma,Forest,Tuesday,Yes,144,Yes
+B913,Crow,Adult,135,Minor Cut,Urban,Wednesday,Yes,132,Yes
+B914,Falcon,Adult,975,Dehydration,Desert,Thursday,Yes,216,Yes
+B915,Pigeon,Juvenile,310,Poisoning,Coastal,Friday,Yes,180,Yes
+B916,Sparrow,Chick,37,Leg Injury,Urban,Saturday,No,36,No
+B917,Parrot,Adult,88,Poisoning,Forest,Sunday,Yes,108,Yes
+B918,Crow,Juvenile,125,Head Trauma,Urban,Monday,Yes,132,Yes
+B919,Falcon,Adult,990,Wing Fracture,Desert,Tuesday,Yes,210,Yes
+B920,Pigeon,Adult,305,Minor Cut,Coastal,Wednesday,Yes,168,Yes
+B921,Sparrow,Juvenile,53,Dehydration,Urban,Thursday,Yes,84,Yes
+B922,Parrot,Chick,73,Leg Injury,Forest,Friday,Yes,72,Yes
+B923,Crow,Adult,140,Head Trauma,Urban,Saturday,Yes,132,Yes
+B924,Falcon,Adult,965,Poisoning,Desert,Sunday,Yes,204,Yes
+B925,Pigeon,Juvenile,295,Dehydration,Coastal,Monday,Yes,120,Yes
+B926,Sparrow,Adult,45,Wing Fracture,Urban,Tuesday,Yes,84,Yes
+B927,Parrot,Juvenile,91,Minor Cut,Forest,Wednesday,Yes,132,Yes
+B928,Crow,Adult,130,Poisoning,Urban,Thursday,Yes,156,Yes
+B929,Falcon,Adult,970,Head Trauma,Desert,Friday,Yes,192,Yes
+B930,Pigeon,Adult,320,Leg Injury,Coastal,Saturday,Yes,180,Yes
+B931,Sparrow,Chick,33,Dehydration,Urban,Sunday,No,36,No
+B932,Parrot,Adult,87,Wing Fracture,Forest,Monday,Yes,120,Yes
+B933,Crow,Juvenile,140,Poisoning,Urban,Tuesday,Yes,132,Yes
+B934,Falcon,Adult,960,Minor Cut,Desert,Wednesday,Yes,204,Yes
+B935,Pigeon,Juvenile,310,Head Trauma,Coastal,Thursday,Yes,156,Yes
+B936,Sparrow,Adult,48,Leg Injury,Urban,Friday,Yes,108,Yes
+B937,Parrot,Juvenile,92,Dehydration,Forest,Saturday,Yes,144,Yes
+B938,Crow,Adult,125,Minor Cut,Urban,Sunday,Yes,132,Yes
+B939,Falcon,Adult,980,Poisoning,Desert,Monday,Yes,216,Yes
+B940,Pigeon,Adult,315,Dehydration,Coastal,Tuesday,Yes,180,Yes
+B941,Sparrow,Juvenile,52,Head Trauma,Urban,Wednesday,Yes,96,Yes
+B942,Parrot,Chick,69,Poisoning,Forest,Thursday,No,42,No
+B943,Crow,Adult,130,Wing Fracture,Urban,Friday,Yes,156,Yes
+B944,Falcon,Adult,975,Minor Cut,Desert,Saturday,Yes,210,Yes
+B945,Pigeon,Juvenile,305,Leg Injury,Coastal,Sunday,Yes,168,Yes
+B946,Sparrow,Adult,49,Poisoning,Urban,Monday,Yes,120,Yes
+B947,Parrot,Juvenile,98,Head Trauma,Forest,Tuesday,Yes,144,Yes
+B948,Crow,Adult,135,Dehydration,Urban,Wednesday,Yes,132,Yes
+B949,Falcon,Adult,965,Leg Injury,Desert,Thursday,Yes,204,Yes
+B950,Pigeon,Adult,300,Minor Cut,Coastal,Friday,Yes,132,Yes
+B951,Sparrow,Chick,36,Dehydration,Urban,Saturday,No,36,No
+B952,Parrot,Adult,90,Poisoning,Forest,Sunday,Yes,108,Yes
+B953,Crow,Juvenile,125,Minor Cut,Urban,Monday,Yes,120,Yes
+B954,Falcon,Adult,980,Head Trauma,Desert,Tuesday,Yes,192,Yes
+B955,Pigeon,Juvenile,315,Dehydration,Coastal,Wednesday,Yes,180,Yes
+B956,Sparrow,Juvenile,51,Wing Fracture,Urban,Thursday,Yes,108,Yes
+B957,Parrot,Chick,74,Head Trauma,Forest,Friday,Yes,84,Yes
+B958,Crow,Adult,140,Poisoning,Urban,Saturday,Yes,132,Yes
+B959,Falcon,Adult,990,Minor Cut,Desert,Sunday,Yes,204,Yes
+B960,Pigeon,Adult,305,Leg Injury,Coastal,Monday,Yes,132,Yes
+B961,Sparrow,Adult,47,Dehydration,Urban,Tuesday,Yes,84,Yes
+B962,Parrot,Juvenile,95,Wing Fracture,Forest,Wednesday,Yes,120,Yes
+B963,Crow,Adult,125,Head Trauma,Urban,Thursday,Yes,156,Yes
+B964,Falcon,Adult,965,Poisoning,Desert,Friday,Yes,216,Yes
+B965,Pigeon,Juvenile,310,Dehydration,Coastal,Saturday,Yes,156,Yes
+B966,Sparrow,Chick,34,Leg Injury,Urban,Sunday,No,42,No
+B967,Parrot,Adult,85,Minor Cut,Forest,Monday,Yes,108,Yes
+B968,Crow,Juvenile,135,Dehydration,Urban,Tuesday,Yes,132,Yes
+B969,Falcon,Adult,970,Wing Fracture,Desert,Wednesday,Yes,192,Yes
+B970,Pigeon,Adult,320,Poisoning,Coastal,Thursday,Yes,168,Yes
+B971,Sparrow,Juvenile,50,Head Trauma,Urban,Friday,Yes,96,Yes
+B972,Parrot,Chick,70,Poisoning,Forest,Saturday,No,36,No
+B973,Crow,Adult,130,Leg Injury,Urban,Sunday,Yes,144,Yes
+B974,Falcon,Adult,980,Minor Cut,Desert,Monday,Yes,204,Yes
+B975,Pigeon,Juvenile,295,Head Trauma,Coastal,Tuesday,Yes,132,Yes
+B976,Sparrow,Adult,46,Dehydration,Urban,Wednesday,Yes,84,Yes
+B977,Parrot,Juvenile,92,Wing Fracture,Forest,Thursday,Yes,132,Yes
+B978,Crow,Adult,140,Minor Cut,Urban,Friday,Yes,120,Yes
+B979,Falcon,Adult,960,Poisoning,Desert,Saturday,Yes,204,Yes
+B980,Pigeon,Adult,310,Leg Injury,Coastal,Sunday,Yes,156,Yes
+B981,Sparrow,Chick,31,Head Trauma,Urban,Monday,No,24,No
+B982,Parrot,Adult,88,Dehydration,Forest,Tuesday,Yes,108,Yes
+B983,Crow,Juvenile,125,Minor Cut,Urban,Wednesday,Yes,132,Yes
+B984,Falcon,Adult,985,Poisoning,Desert,Thursday,Yes,204,Yes
+B985,Pigeon,Juvenile,310,Dehydration,Coastal,Friday,Yes,168,Yes
+B986,Sparrow,Adult,49,Minor Cut,Urban,Saturday,Yes,84,Yes
+B987,Parrot,Juvenile,95,Head Trauma,Forest,Sunday,Yes,132,Yes
+B988,Crow,Adult,135,Poisoning,Urban,Monday,Yes,156,Yes
+B989,Falcon,Adult,970,Leg Injury,Desert,Tuesday,Yes,204,Yes
+B990,Pigeon,Adult,315,Minor Cut,Coastal,Wednesday,Yes,132,Yes
+B991,Sparrow,Chick,33,Dehydration,Urban,Thursday,No,36,No
+B992,Parrot,Adult,90,Leg Injury,Forest,Friday,Yes,120,Yes
+B993,Crow,Juvenile,130,Wing Fracture,Urban,Saturday,Yes,144,Yes
+B994,Falcon,Adult,965,Head Trauma,Desert,Sunday,Yes,216,Yes
+B995,Pigeon,Juvenile,300,Poisoning,Coastal,Monday,Yes,132,Yes
+B996,Sparrow,Adult,47,Dehydration,Urban,Tuesday,Yes,96,Yes
+B997,Parrot,Juvenile,93,Minor Cut,Forest,Wednesday,Yes,132,Yes
+B998,Crow,Adult,125,Leg Injury,Urban,Thursday,Yes,144,Yes
+B999,Falcon,Adult,980,Poisoning,Desert,Friday,Yes,192,Yes
+B1000,Pigeon,Adult,310,Head Trauma,Coastal,Saturday,Yes,156,Yes
