@@ -52,7 +52,3 @@ This project focuses on applying Machine Learning techniques to analyze and clas
 
 * Achieved [XX]% accuracy on test data (replace with actual results)
 * Key insights: [e.g., most misclassified species, feature importance, habitat patterns]
-
-
-
-If you want, I can **also make it even more concise and LinkedIn-ready** while keeping all the highlights. Do you want me to do that?
