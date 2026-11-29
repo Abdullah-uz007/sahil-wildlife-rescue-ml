@@ -1,54 +1,30 @@
-# Sahil Wildlife – Machine Learning Assignment
+# Sahil's Wildlife Rescue: Bird Recovery Prediction
 
-## 🐾 Project Overview
+A machine learning assignment. A small wildlife rescue centre records details about every injured bird that comes in; the task is to predict whether the bird recovers.
 
-This project focuses on applying Machine Learning techniques to analyze and classify wildlife data collected from Sahil’s dataset. The goal is to develop predictive models that can identify different species and understand patterns in wildlife behavior and distribution.
+## Data
 
-## 🎯 Objective
+`data/sahil_wildlife_recovery.csv` has one row per bird: species, age group, weight, injury type, habitat region, arrival day, whether it received treatment, hours in care, and the target, `recovered` (Yes/No). About 87% of the birds recovered, so the classes are imbalanced.
 
-* Classify wildlife species based on given features.
-* Explore patterns in the dataset using EDA (Exploratory Data Analysis).
-* Apply ML algorithms to achieve accurate predictions.
-* Visualize results to support insights and decision-making.
+## What the notebook does
 
-## 📂 Dataset
+1. Explores the data: shape, missing values, duplicates and the recovered/not recovered split
+2. Cleans it, one-hot encodes the categorical columns, scales the numeric ones and makes an 80/20 train/test split
+3. Trains logistic regression, a decision tree and a random forest, with accuracy, precision, recall and F1 for each
+4. Compares the three in a table and a bar chart, and discusses the class imbalance
 
-* Source: Sahil Wildlife Dataset
-* Features include: species, habitat, weight, height, activity patterns, and other relevant characteristics.
-* Target variable: `Species` (or the specific label depending on dataset)
+## Results
 
-## 🧩 Methodology
+All three models score about 99% accuracy on the test set. Logistic regression does best, with 0.995 accuracy and 0.997 F1. With 87% of birds recovering, accuracy alone flatters the models, so recall on the birds that didn't recover is the number to watch.
 
-1. **Data Preprocessing**
+## Files
 
-   * Handling missing values
-   * Encoding categorical variables
-   * Feature scaling/normalization
+```
+data/sahil_wildlife_recovery.csv
+notebook/Machine_Learning_Assignment_01.ipynb
+outputs/                              a screenshot from the notebook
+```
 
-2. **Exploratory Data Analysis (EDA)**
+## Tools
 
-   * Statistical summaries
-   * Visualization of species distribution, correlations, and feature importance
-
-3. **Modeling**
-
-   * Split data into training and testing sets
-   * Apply Machine Learning algorithms (e.g., Decision Tree, Random Forest, SVM, KNN)
-   * Evaluate model performance using metrics like Accuracy, Precision, Recall, and F1-Score
-
-4. **Visualization & Insights**
-
-   * Confusion matrices and performance graphs
-   * Insights on species distribution and prediction patterns
-
-## 🛠️ Tools & Technologies
-
-* Python
-* Pandas, NumPy
-* Matplotlib, Seaborn
-* Scikit-learn
-
-## 📈 Results
-
-* Achieved [XX]% accuracy on test data (replace with actual results)
-* Key insights: [e.g., most misclassified species, feature importance, habitat patterns]
+Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn.
